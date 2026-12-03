@@ -1,0 +1,168 @@
+﻿folder_id,iast,brahmi,consonant,vowel,confidence,train_images,confirmed_on_photo,evidence,review_status
+1,ka,𑀓,ka,a,high,21,,cross (+) body; complete 9-form block,PROPOSED - pending review by a qualified Brahmi reader
+2,kā,𑀓𑀸,ka,ā,high,18,,cross (+) body; complete 9-form block,PROPOSED - pending review by a qualified Brahmi reader
+3,ki,𑀓𑀺,ka,i,high,17,,cross (+) body; complete 9-form block,PROPOSED - pending review by a qualified Brahmi reader
+4,kī,𑀓𑀻,ka,ī,high,17,,cross (+) body; complete 9-form block,PROPOSED - pending review by a qualified Brahmi reader
+5,ku,𑀓𑀼,ka,u,high,17,,cross (+) body; complete 9-form block,PROPOSED - pending review by a qualified Brahmi reader
+6,kū,𑀓𑀽,ka,ū,high,17,,cross (+) body; complete 9-form block,PROPOSED - pending review by a qualified Brahmi reader
+7,ke,𑀓𑁂,ka,e,high,18,,cross (+) body; complete 9-form block,PROPOSED - pending review by a qualified Brahmi reader
+8,ko,𑀓𑁄,ka,o,high,17,,cross (+) body; complete 9-form block,PROPOSED - pending review by a qualified Brahmi reader
+9,kaṃ,𑀓𑀁,ka,aṃ,high,18,,cross (+) body; complete 9-form block,PROPOSED - pending review by a qualified Brahmi reader
+10,ga,𑀕,ga,a,medium,21,,Λ body; single form,PROPOSED - pending review by a qualified Brahmi reader
+11,gha,𑀖,gha,a,medium,9,,tall-left ɯ-like body; complete 9-form block,PROPOSED - pending review by a qualified Brahmi reader
+12,ghā,𑀖𑀸,gha,ā,medium,15,,tall-left ɯ-like body; complete 9-form block,PROPOSED - pending review by a qualified Brahmi reader
+13,ghi,𑀖𑀺,gha,i,medium,16,,tall-left ɯ-like body; complete 9-form block,PROPOSED - pending review by a qualified Brahmi reader
+14,ghī,𑀖𑀻,gha,ī,medium,17,,tall-left ɯ-like body; complete 9-form block,PROPOSED - pending review by a qualified Brahmi reader
+15,ghu,𑀖𑀼,gha,u,medium,17,,tall-left ɯ-like body; complete 9-form block,PROPOSED - pending review by a qualified Brahmi reader
+16,ghū,𑀖𑀽,gha,ū,medium,18,,tall-left ɯ-like body; complete 9-form block,PROPOSED - pending review by a qualified Brahmi reader
+17,ghe,𑀖𑁂,gha,e,medium,17,,tall-left ɯ-like body; complete 9-form block,PROPOSED - pending review by a qualified Brahmi reader
+18,gho,𑀖𑁄,gha,o,medium,17,,tall-left ɯ-like body; complete 9-form block,PROPOSED - pending review by a qualified Brahmi reader
+19,ghaṃ,𑀖𑀁,gha,aṃ,medium,17,,tall-left ɯ-like body; complete 9-form block,PROPOSED - pending review by a qualified Brahmi reader
+20,ṅa,𑀗,ṅa,a,low,18,,"[ body matches the font ṅa; ā drawn as a middle bar (E), as in the C/Є pair 53/54; i..e forms uncertain",PROPOSED - pending review by a qualified Brahmi reader
+21,ṅā,𑀗𑀸,ṅa,ā,low,17,,"[ body matches the font ṅa; ā drawn as a middle bar (E), as in the C/Є pair 53/54; i..e forms uncertain",PROPOSED - pending review by a qualified Brahmi reader
+22,ṅi,𑀗𑀺,ṅa,i,low,17,,"[ body matches the font ṅa; ā drawn as a middle bar (E), as in the C/Є pair 53/54; i..e forms uncertain",PROPOSED - pending review by a qualified Brahmi reader
+23,ṅī,𑀗𑀻,ṅa,ī,low,17,,"[ body matches the font ṅa; ā drawn as a middle bar (E), as in the C/Є pair 53/54; i..e forms uncertain",PROPOSED - pending review by a qualified Brahmi reader
+24,ṅu,𑀗𑀼,ṅa,u,low,17,,"[ body matches the font ṅa; ā drawn as a middle bar (E), as in the C/Є pair 53/54; i..e forms uncertain",PROPOSED - pending review by a qualified Brahmi reader
+25,ṅū,𑀗𑀽,ṅa,ū,low,17,,"[ body matches the font ṅa; ā drawn as a middle bar (E), as in the C/Є pair 53/54; i..e forms uncertain",PROPOSED - pending review by a qualified Brahmi reader
+26,ṅe,𑀗𑁂,ṅa,e,low,17,,"[ body matches the font ṅa; ā drawn as a middle bar (E), as in the C/Є pair 53/54; i..e forms uncertain",PROPOSED - pending review by a qualified Brahmi reader
+27,ṅaṃ,𑀗𑀁,ṅa,aṃ,low,17,,"[ body matches the font ṅa; ā drawn as a middle bar (E), as in the C/Є pair 53/54; i..e forms uncertain",PROPOSED - pending review by a qualified Brahmi reader
+28,ca,𑀘,ca,a,medium,20,,"d-like body; ā/u/o forms (29, 32, 33) uncertain",PROPOSED - pending review by a qualified Brahmi reader
+29,cā,𑀘𑀸,ca,ā,low,22,,"d-like body; ā/u/o forms (29, 32, 33) uncertain",PROPOSED - pending review by a qualified Brahmi reader
+30,ci,𑀘𑀺,ca,i,medium,19,,"d-like body; ā/u/o forms (29, 32, 33) uncertain",PROPOSED - pending review by a qualified Brahmi reader
+31,cī,𑀘𑀻,ca,ī,medium,19,,"d-like body; ā/u/o forms (29, 32, 33) uncertain",PROPOSED - pending review by a qualified Brahmi reader
+32,cu,𑀘𑀼,ca,u,low,17,,"d-like body; ā/u/o forms (29, 32, 33) uncertain",PROPOSED - pending review by a qualified Brahmi reader
+33,co,𑀘𑁄,ca,o,low,20,,"d-like body; ā/u/o forms (29, 32, 33) uncertain",PROPOSED - pending review by a qualified Brahmi reader
+34,caṃ,𑀘𑀁,ca,aṃ,medium,17,,"d-like body; ā/u/o forms (29, 32, 33) uncertain",PROPOSED - pending review by a qualified Brahmi reader
+35,cha,𑀙,cha,a,medium,13,,ф-like body; form 39 (o vs e) uncertain,PROPOSED - pending review by a qualified Brahmi reader
+36,chā,𑀙𑀸,cha,ā,medium,12,,ф-like body; form 39 (o vs e) uncertain,PROPOSED - pending review by a qualified Brahmi reader
+37,chi,𑀙𑀺,cha,i,medium,6,,ф-like body; form 39 (o vs e) uncertain,PROPOSED - pending review by a qualified Brahmi reader
+38,chī,𑀙𑀻,cha,ī,medium,16,,ф-like body; form 39 (o vs e) uncertain,PROPOSED - pending review by a qualified Brahmi reader
+39,cho,𑀙𑁄,cha,o,low,12,,ф-like body; form 39 (o vs e) uncertain,PROPOSED - pending review by a qualified Brahmi reader
+40,chaṃ,𑀙𑀁,cha,aṃ,medium,14,,ф-like body; form 39 (o vs e) uncertain,PROPOSED - pending review by a qualified Brahmi reader
+41,ja,𑀚,ja,a,medium,21,,Ɛ-like curved body; 43 = ji seen on Lumbini line 1; 42/46 forms uncertain,PROPOSED - pending review by a qualified Brahmi reader
+42,jā,𑀚𑀸,ja,ā,low,21,,Ɛ-like curved body; 43 = ji seen on Lumbini line 1; 42/46 forms uncertain,PROPOSED - pending review by a qualified Brahmi reader
+43,ji,𑀚𑀺,ja,i,medium,22,Lumbini line 1 (development photo),Ɛ-like curved body; 43 = ji seen on Lumbini line 1; 42/46 forms uncertain,PROPOSED - pending review by a qualified Brahmi reader
+44,jī,𑀚𑀻,ja,ī,medium,22,,Ɛ-like curved body; 43 = ji seen on Lumbini line 1; 42/46 forms uncertain,PROPOSED - pending review by a qualified Brahmi reader
+45,je,𑀚𑁂,ja,e,medium,23,,Ɛ-like curved body; 43 = ji seen on Lumbini line 1; 42/46 forms uncertain,PROPOSED - pending review by a qualified Brahmi reader
+46,jo,𑀚𑁄,ja,o,low,20,,Ɛ-like curved body; 43 = ji seen on Lumbini line 1; 42/46 forms uncertain,PROPOSED - pending review by a qualified Brahmi reader
+47,jaṃ,𑀚𑀁,ja,aṃ,medium,24,,Ɛ-like curved body; 43 = ji seen on Lumbini line 1; 42/46 forms uncertain,PROPOSED - pending review by a qualified Brahmi reader
+48,jha,𑀛,jha,a,low,10,,shape only loosely resembles the font jha,PROPOSED - pending review by a qualified Brahmi reader
+49,jhaṃ,𑀛𑀁,jha,aṃ,low,20,,shape only loosely resembles the font jha,PROPOSED - pending review by a qualified Brahmi reader
+50,ña,𑀜,ña,a,low,21,,h-like body matches the font ña,PROPOSED - pending review by a qualified Brahmi reader
+51,ñā,𑀜𑀸,ña,ā,low,21,,h-like body matches the font ña,PROPOSED - pending review by a qualified Brahmi reader
+52,ñaṃ,𑀜𑀁,ña,aṃ,low,21,,h-like body matches the font ña,PROPOSED - pending review by a qualified Brahmi reader
+53,ṭa,𑀝,ṭa,a,low,13,,C body matches font ṭa; ā drawn as middle bar (Є),PROPOSED - pending review by a qualified Brahmi reader
+54,ṭā,𑀝𑀸,ṭa,ā,low,21,,C body matches font ṭa; ā drawn as middle bar (Є),PROPOSED - pending review by a qualified Brahmi reader
+55,ṭi,𑀝𑀺,ṭa,i,low,20,,C body matches font ṭa; ā drawn as middle bar (Є),PROPOSED - pending review by a qualified Brahmi reader
+56,ṭī,𑀝𑀻,ṭa,ī,low,21,,C body matches font ṭa; ā drawn as middle bar (Є),PROPOSED - pending review by a qualified Brahmi reader
+57,ṭe,𑀝𑁂,ṭa,e,low,22,,C body matches font ṭa; ā drawn as middle bar (Є),PROPOSED - pending review by a qualified Brahmi reader
+58,ṭaṃ,𑀝𑀁,ṭa,aṃ,low,21,,C body matches font ṭa; ā drawn as middle bar (Є),PROPOSED - pending review by a qualified Brahmi reader
+59,ṭha,𑀞,ṭha,a,low,12,,plain circle matches font ṭha,PROPOSED - pending review by a qualified Brahmi reader
+60,ṭhā,𑀞𑀸,ṭha,ā,low,20,,plain circle matches font ṭha,PROPOSED - pending review by a qualified Brahmi reader
+61,ṭhi,𑀞𑀺,ṭha,i,low,21,,plain circle matches font ṭha,PROPOSED - pending review by a qualified Brahmi reader
+62,ṭhī,𑀞𑀻,ṭha,ī,low,21,,plain circle matches font ṭha,PROPOSED - pending review by a qualified Brahmi reader
+63,ṭhaṃ,𑀞𑀁,ṭha,aṃ,low,21,,plain circle matches font ṭha,PROPOSED - pending review by a qualified Brahmi reader
+64,ḍa,𑀟,ḍa,a,low,21,,hooked body; identity between ḍa and ḍha uncertain; folders 70/71 were removed in cleaning,PROPOSED - pending review by a qualified Brahmi reader
+65,ḍā,𑀟𑀸,ḍa,ā,low,21,,hooked body; identity between ḍa and ḍha uncertain; folders 70/71 were removed in cleaning,PROPOSED - pending review by a qualified Brahmi reader
+66,ḍi,𑀟𑀺,ḍa,i,low,5,,hooked body; identity between ḍa and ḍha uncertain; folders 70/71 were removed in cleaning,PROPOSED - pending review by a qualified Brahmi reader
+67,ḍī,𑀟𑀻,ḍa,ī,low,22,,hooked body; identity between ḍa and ḍha uncertain; folders 70/71 were removed in cleaning,PROPOSED - pending review by a qualified Brahmi reader
+68,ḍe,𑀟𑁂,ḍa,e,low,22,,hooked body; identity between ḍa and ḍha uncertain; folders 70/71 were removed in cleaning,PROPOSED - pending review by a qualified Brahmi reader
+69,ḍaṃ,𑀟𑀁,ḍa,aṃ,low,12,,hooked body; identity between ḍa and ḍha uncertain; folders 70/71 were removed in cleaning,PROPOSED - pending review by a qualified Brahmi reader
+72,ṇa,𑀡,ṇa,a,low,19,,I body matches font ṇa; folder 76 removed in cleaning; vowel forms uncertain,PROPOSED - pending review by a qualified Brahmi reader
+73,ṇī,𑀡𑀻,ṇa,ī,low,21,,I body matches font ṇa; folder 76 removed in cleaning; vowel forms uncertain,PROPOSED - pending review by a qualified Brahmi reader
+74,ṇu,𑀡𑀼,ṇa,u,low,19,,I body matches font ṇa; folder 76 removed in cleaning; vowel forms uncertain,PROPOSED - pending review by a qualified Brahmi reader
+75,ṇū,𑀡𑀽,ṇa,ū,low,20,,I body matches font ṇa; folder 76 removed in cleaning; vowel forms uncertain,PROPOSED - pending review by a qualified Brahmi reader
+77,ṇo,𑀡𑁄,ṇa,o,low,23,,I body matches font ṇa; folder 76 removed in cleaning; vowel forms uncertain,PROPOSED - pending review by a qualified Brahmi reader
+78,ṇaṃ,𑀡𑀁,ṇa,aṃ,low,22,,I body matches font ṇa; folder 76 removed in cleaning; vowel forms uncertain,PROPOSED - pending review by a qualified Brahmi reader
+79,ta,𑀢,ta,a,high,21,,ʎ / Y body; 81 = ti seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+80,tā,𑀢𑀸,ta,ā,high,21,,ʎ / Y body; 81 = ti seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+81,ti,𑀢𑀺,ta,i,high,21,Lumbini line 1 (development photo),ʎ / Y body; 81 = ti seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+82,tī,𑀢𑀻,ta,ī,high,21,,ʎ / Y body; 81 = ti seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+83,tu,𑀢𑀼,ta,u,high,21,,ʎ / Y body; 81 = ti seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+84,te,𑀢𑁂,ta,e,high,21,,ʎ / Y body; 81 = ti seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+85,to,𑀢𑁄,ta,o,high,21,,ʎ / Y body; 81 = ti seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+86,taṃ,𑀢𑀁,ta,aṃ,high,21,,ʎ / Y body; 81 = ti seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+87,tha,𑀣,tha,a,medium,22,,circle with centre dot matches font tha,PROPOSED - pending review by a qualified Brahmi reader
+88,thā,𑀣𑀸,tha,ā,medium,21,,circle with centre dot matches font tha,PROPOSED - pending review by a qualified Brahmi reader
+89,thi,𑀣𑀺,tha,i,medium,21,,circle with centre dot matches font tha,PROPOSED - pending review by a qualified Brahmi reader
+90,thī,𑀣𑀻,tha,ī,medium,21,,circle with centre dot matches font tha,PROPOSED - pending review by a qualified Brahmi reader
+91,da,𑀤,da,a,high,20,Lumbini line 1 (development photo),hooked reverse-C body; 91/97 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+92,dā,𑀤𑀸,da,ā,high,22,,hooked reverse-C body; 91/97 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+93,di,𑀤𑀺,da,i,high,22,,hooked reverse-C body; 91/97 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+94,dī,𑀤𑀻,da,ī,high,21,,hooked reverse-C body; 91/97 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+95,du,𑀤𑀼,da,u,high,23,,hooked reverse-C body; 91/97 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+96,dū,𑀤𑀽,da,ū,high,19,,hooked reverse-C body; 91/97 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+97,de,𑀤𑁂,da,e,high,21,Lumbini line 1 (development photo),hooked reverse-C body; 91/97 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+98,do,𑀤𑁄,da,o,high,21,,hooked reverse-C body; 91/97 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+99,daṃ,𑀤𑀁,da,aṃ,high,21,,hooked reverse-C body; 91/97 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+100,dha,𑀥,dha,a,medium,20,,D body matches font dha; 104 (o vs e) uncertain,PROPOSED - pending review by a qualified Brahmi reader
+101,dhā,𑀥𑀸,dha,ā,medium,19,,D body matches font dha; 104 (o vs e) uncertain,PROPOSED - pending review by a qualified Brahmi reader
+102,dhi,𑀥𑀺,dha,i,medium,20,,D body matches font dha; 104 (o vs e) uncertain,PROPOSED - pending review by a qualified Brahmi reader
+103,dhī,𑀥𑀻,dha,ī,medium,21,,D body matches font dha; 104 (o vs e) uncertain,PROPOSED - pending review by a qualified Brahmi reader
+104,dho,𑀥𑁄,dha,o,low,21,,D body matches font dha; 104 (o vs e) uncertain,PROPOSED - pending review by a qualified Brahmi reader
+105,dhaṃ,𑀥𑀁,dha,aṃ,medium,21,,D body matches font dha; 104 (o vs e) uncertain,PROPOSED - pending review by a qualified Brahmi reader
+106,na,𑀦,na,a,high,21,Lumbini line 1 (development photo),inverted-T body; 106/114 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+107,nā,𑀦𑀸,na,ā,high,21,,inverted-T body; 106/114 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+108,ni,𑀦𑀺,na,i,high,19,,inverted-T body; 106/114 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+109,nī,𑀦𑀻,na,ī,high,24,,inverted-T body; 106/114 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+110,nu,𑀦𑀼,na,u,high,21,,inverted-T body; 106/114 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+111,nū,𑀦𑀽,na,ū,high,22,,inverted-T body; 106/114 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+112,ne,𑀦𑁂,na,e,high,22,,inverted-T body; 106/114 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+113,no,𑀦𑁄,na,o,high,22,,inverted-T body; 106/114 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+114,naṃ,𑀦𑀁,na,aṃ,high,21,Lumbini line 1 (development photo),inverted-T body; 106/114 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+115,pa,𑀧,pa,a,high,24,,U body,PROPOSED - pending review by a qualified Brahmi reader
+116,pā,𑀧𑀸,pa,ā,high,21,,U body,PROPOSED - pending review by a qualified Brahmi reader
+117,pi,𑀧𑀺,pa,i,high,21,,U body,PROPOSED - pending review by a qualified Brahmi reader
+118,pī,𑀧𑀻,pa,ī,high,22,,U body,PROPOSED - pending review by a qualified Brahmi reader
+119,pu,𑀧𑀼,pa,u,high,22,,U body,PROPOSED - pending review by a qualified Brahmi reader
+120,pe,𑀧𑁂,pa,e,high,9,,U body,PROPOSED - pending review by a qualified Brahmi reader
+121,paṃ,𑀧𑀁,pa,aṃ,high,22,,U body,PROPOSED - pending review by a qualified Brahmi reader
+122,bha,𑀪,bha,a,medium,16,,ㅠ-like body; no bhi/bhā etc. forms in the dataset,PROPOSED - pending review by a qualified Brahmi reader
+123,bhaṃ,𑀪𑀁,bha,aṃ,medium,21,,ㅠ-like body; no bhi/bhā etc. forms in the dataset,PROPOSED - pending review by a qualified Brahmi reader
+124,ma,𑀫,ma,a,medium,5,,ȣ body matches font ma,PROPOSED - pending review by a qualified Brahmi reader
+125,mā,𑀫𑀸,ma,ā,medium,23,,ȣ body matches font ma,PROPOSED - pending review by a qualified Brahmi reader
+126,mi,𑀫𑀺,ma,i,medium,21,,ȣ body matches font ma,PROPOSED - pending review by a qualified Brahmi reader
+127,mu,𑀫𑀼,ma,u,medium,21,,ȣ body matches font ma,PROPOSED - pending review by a qualified Brahmi reader
+128,me,𑀫𑁂,ma,e,medium,22,,ȣ body matches font ma,PROPOSED - pending review by a qualified Brahmi reader
+129,mo,𑀫𑁄,ma,o,medium,22,,ȣ body matches font ma,PROPOSED - pending review by a qualified Brahmi reader
+130,maṃ,𑀫𑀁,ma,aṃ,medium,6,,ȣ body matches font ma,PROPOSED - pending review by a qualified Brahmi reader
+131,ya,𑀬,ya,a,high,21,,ɰ / ψ body,PROPOSED - pending review by a qualified Brahmi reader
+132,yā,𑀬𑀸,ya,ā,high,5,,ɰ / ψ body,PROPOSED - pending review by a qualified Brahmi reader
+133,yi,𑀬𑀺,ya,i,high,20,,ɰ / ψ body,PROPOSED - pending review by a qualified Brahmi reader
+134,yī,𑀬𑀻,ya,ī,high,22,,ɰ / ψ body,PROPOSED - pending review by a qualified Brahmi reader
+135,ye,𑀬𑁂,ya,e,high,20,,ɰ / ψ body,PROPOSED - pending review by a qualified Brahmi reader
+136,yo,𑀬𑁄,ya,o,high,3,,ɰ / ψ body,PROPOSED - pending review by a qualified Brahmi reader
+137,la,𑀮,la,a,high,15,,J body; complete 9-form block,PROPOSED - pending review by a qualified Brahmi reader
+138,lā,𑀮𑀸,la,ā,high,22,,J body; complete 9-form block,PROPOSED - pending review by a qualified Brahmi reader
+139,li,𑀮𑀺,la,i,high,3,,J body; complete 9-form block,PROPOSED - pending review by a qualified Brahmi reader
+140,lī,𑀮𑀻,la,ī,high,12,,J body; complete 9-form block,PROPOSED - pending review by a qualified Brahmi reader
+141,lu,𑀮𑀼,la,u,high,16,,J body; complete 9-form block,PROPOSED - pending review by a qualified Brahmi reader
+142,lū,𑀮𑀽,la,ū,high,2,,J body; complete 9-form block,PROPOSED - pending review by a qualified Brahmi reader
+143,le,𑀮𑁂,la,e,high,17,,J body; complete 9-form block,PROPOSED - pending review by a qualified Brahmi reader
+144,lo,𑀮𑁄,la,o,high,23,,J body; complete 9-form block,PROPOSED - pending review by a qualified Brahmi reader
+145,laṃ,𑀮𑀁,la,aṃ,high,11,,J body; complete 9-form block,PROPOSED - pending review by a qualified Brahmi reader
+146,,,,,unknown,15,,shape not matched to any font consonant,PROPOSED - pending review by a qualified Brahmi reader
+147,va,𑀯,va,a,high,14,Lumbini line 1 (development photo),circle + stem; 147/150 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+148,vā,𑀯𑀸,va,ā,high,23,Lumbini line 1 (development photo),circle + stem; 147/150 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+149,vi,𑀯𑀺,va,i,high,22,,circle + stem; 147/150 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+150,vī,𑀯𑀻,va,ī,high,24,Lumbini line 1 (development photo),circle + stem; 147/150 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+151,ve,𑀯𑁂,va,e,high,25,,circle + stem; 147/150 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+152,vaṃ,𑀯𑀁,va,aṃ,high,20,,circle + stem; 147/150 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+153,sa,𑀲,sa,a,high,20,Lumbini line 1 (development photo),hooked ɿ body; 153/154 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+154,sā,𑀲𑀸,sa,ā,high,18,Lumbini line 1 (development photo),hooked ɿ body; 153/154 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+155,si,𑀲𑀺,sa,i,high,22,,hooked ɿ body; 153/154 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+156,sī,𑀲𑀻,sa,ī,high,22,,hooked ɿ body; 153/154 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+157,su,𑀲𑀼,sa,u,high,21,,hooked ɿ body; 153/154 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+158,sū,𑀲𑀽,sa,ū,high,3,,hooked ɿ body; 153/154 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+159,se,𑀲𑁂,sa,e,high,3,,hooked ɿ body; 153/154 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+160,so,𑀲𑁄,sa,o,high,16,,hooked ɿ body; 153/154 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+161,saṃ,𑀲𑀁,sa,aṃ,high,25,,hooked ɿ body; 153/154 seen on Lumbini line 1,PROPOSED - pending review by a qualified Brahmi reader
+162,ha,𑀳,ha,a,medium,22,,tall-left body matches font ha; 163/165 (ā vs e) uncertain,PROPOSED - pending review by a qualified Brahmi reader
+163,hā,𑀳𑀸,ha,ā,low,12,,tall-left body matches font ha; 163/165 (ā vs e) uncertain,PROPOSED - pending review by a qualified Brahmi reader
+164,hu,𑀳𑀼,ha,u,medium,10,,tall-left body matches font ha; 163/165 (ā vs e) uncertain,PROPOSED - pending review by a qualified Brahmi reader
+165,he,𑀳𑁂,ha,e,low,24,,tall-left body matches font ha; 163/165 (ā vs e) uncertain,PROPOSED - pending review by a qualified Brahmi reader
+166,haṃ,𑀳𑀁,ha,aṃ,medium,23,,tall-left body matches font ha; 163/165 (ā vs e) uncertain,PROPOSED - pending review by a qualified Brahmi reader
+167,a,𑀅,(independent vowel),a,medium,20,,"independent vowel; matches font shape (a: K-like, ā: K-like with bar, i: three dots, e: triangle)",PROPOSED - pending review by a qualified Brahmi reader
+168,ā,𑀆,(independent vowel),ā,medium,14,,"independent vowel; matches font shape (a: K-like, ā: K-like with bar, i: three dots, e: triangle)",PROPOSED - pending review by a qualified Brahmi reader
+169,i,𑀇,(independent vowel),i,medium,7,,"independent vowel; matches font shape (a: K-like, ā: K-like with bar, i: three dots, e: triangle)",PROPOSED - pending review by a qualified Brahmi reader
+170,e,𑀏,(independent vowel),e,medium,19,,"independent vowel; matches font shape (a: K-like, ā: K-like with bar, i: three dots, e: triangle)",PROPOSED - pending review by a qualified Brahmi reader

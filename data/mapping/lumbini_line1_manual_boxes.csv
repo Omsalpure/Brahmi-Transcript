@@ -1,0 +1,24 @@
+position,published_aksara_iast,x0,y0,x1,y1,visibility,alignment,note
+1,de,165,340,245,555,clear,probable,first glyph of the line; da body with e-bar at top left
+2,vā,248,340,318,548,clear,probable,circle + stem + right bar
+3,naṃ,318,355,412,535,clear,probable,inverted T with a dot to the right (anusvāra) - dot vs stone pit not provable from pixels
+4,pi,425,375,505,530,faint,uncertain,shallow U; strokes barely visible in this photo
+5,ye,520,338,625,520,clear,probable,
+6,na,645,300,765,520,clear,probable,inverted T
+7,pi,815,330,900,510,faint,uncertain,worn area with glare; U shape faint
+8,ya,900,230,1045,500,faint,uncertain,worn area with glare; outline partly visible
+9,da,1040,230,1145,490,clear,probable,
+10,si,1150,270,1265,500,clear,probable,
+11,na,1290,290,1440,500,clear,probable,inverted T
+12,lā,1495,260,1685,490,clear,probable,
+13,ji,1720,245,1820,478,clear,probable,
+14,na,1870,230,2015,472,clear,probable,inverted T
+15,vī,2062,225,2175,485,clear,probable,circle + stem + double hook
+16,sa,2183,237,2303,475,clear,probable,
+17,ti,2320,224,2422,475,clear,probable,
+18,va,2443,260,2530,485,clear,probable,circle + stem
+19,sā,2530,270,2640,485,clear,probable,
+20,bhi,2665,282,2818,503,clear,probable,NO dataset folder for bhi
+21,si,2817,292,2880,480,clear,probable,narrow; touches position 22
+22,te,2880,320,2982,530,clear,probable,
+23,na,2994,333,3075,527,clear,probable,last glyph of the line; inverted T
