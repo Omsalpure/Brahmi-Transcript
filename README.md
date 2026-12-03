@@ -27,7 +27,7 @@ Electronics and Computer Engineering
 
 | Part | Technology |
 |---|---|
-| Language and UI | Python 3.13 (64-bit), PySide6 6.12 (Qt): one desktop window with **Translate** and **Word Lookup** |
+| Language and UI | Python 3.13 (64-bitt), PySide6 6.12 (Qt): one desktop window with **Translate** and **Word Lookup** |
 | Recognition | PyTorch 2.14 / torchvision 0.29: a U-Net text detector, a two-model CNN glyph recogniser, and the FactorNet7 word recogniser |
 | Image handling | OpenCV 5.1, Pillow 13, NumPy 2.5 |
 | Language | A rule-based Ashokan Prakrit analyser with a cited lexicon; English and Marathi sentence composer; Brahmi ↔ IAST ↔ Devanagari conversion |
