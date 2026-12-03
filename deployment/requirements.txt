@@ -1,0 +1,11 @@
+# Runtime requirements of the Brahmi Transcript desktop app (Python 3.13, 64-bit, Windows 10/11).
+# Versions are the ones the app was verified with. From PyPI, torch installs the CPU build on Windows; the app runs on
+# the CPU (slower than with a GPU, same results). For an NVIDIA GPU, install the CUDA build of the same torch version
+# from https://download.pytorch.org/whl/ instead.
+numpy==2.5.4
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+PySide6==6.12.0
+torch==2.14.1
+torchvision==0.29.1
+wordfreq==3.1.1
