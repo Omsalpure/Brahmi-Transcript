@@ -2,7 +2,7 @@
 
 ## Problem Statement
 
-AI-Based Brahmi Script Recognition and Translation System Using Deep Learning and Computer Vision
+The Brahmi script is one of the oldest writing systems of ancient India and serves as the foundation for many modern Indian scripts. However, due to the scarcity of experts and the complexity of the script, translating Brahmi inscriptions is a difficult and time-consuming process. This project proposes an AI- powered system that automatically detects Brahmi characters from images, recognizes the script using deep learning, translates it into modern languages such as Marathi, Hindi, or English, and provides the translated output through a user-friendly application.
 
 ## Team Members
 
