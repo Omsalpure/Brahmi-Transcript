@@ -1,0 +1,757 @@
+[
+ {
+  "id": "lk_type_word",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "type",
+  "keys": "ghar",
+  "expect_typed": "𑀖𑀭",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀖𑀭"
+  ]
+ },
+ {
+  "id": "lk_type_edit_backspace",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "type",
+  "keys": "pANa",
+  "edits": [
+   [
+    "backspace",
+    1
+   ],
+   [
+    "type",
+    "I"
+   ]
+  ],
+  "expect_typed": "𑀧𑀸𑀡𑀻",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀧𑀸𑀡𑀻"
+  ]
+ },
+ {
+  "id": "lk_paste_brahmi",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "paste",
+  "text": "𑀖𑀭 𑀧𑀸𑀡𑀻 𑀤𑀕𑀟",
+  "phonetic": false,
+  "expect_typed": "𑀖𑀭 𑀧𑀸𑀡𑀻 𑀤𑀕𑀟",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀖𑀭",
+   "𑀧𑀸𑀡𑀻",
+   "𑀤𑀕𑀟"
+  ]
+ },
+ {
+  "id": "lk_type_name",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "type",
+  "keys": "sAI sAlapure",
+  "expect_typed": "𑀲𑀸𑀈 𑀲𑀸𑀮𑀧𑀼𑀭𑁂",
+  "expect_status": "ok",
+  "expect_name": [
+   "साई सालपुरे"
+  ]
+ },
+ {
+  "id": "lk_paste_devanagari_name",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "paste",
+  "text": "ओम सालपुरे",
+  "phonetic": false,
+  "expect_status": "ok",
+  "expect_name": [
+   "ओम सालपुरे"
+  ]
+ },
+ {
+  "id": "lk_text_mixed_out_of_list",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "text",
+  "text": "𑀓𑀺𑀢𑀸𑀩 𑀓𑀴𑀻 𑀧𑀼𑀲𑁆𑀢𑀓",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀓𑀴𑀻",
+   "𑀧𑀼𑀲𑁆𑀢𑀓"
+  ],
+  "expect_not_in_list": [
+   "𑀓𑀺𑀢𑀸𑀩"
+  ]
+ },
+ {
+  "id": "lk_text_historical_entry",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "text",
+  "text": "𑀲",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀲"
+  ]
+ },
+ {
+  "id": "tr_type_word",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "type",
+  "keys": "dhaMma ",
+  "language": "auto",
+  "expect_typed": "𑀥𑀁𑀫 ",
+  "expect_kind": "translation",
+  "expect_english_contains": [
+   "Dhamma"
+  ],
+  "expect_reading_nonempty": true
+ },
+ {
+  "id": "tr_paste_royal_formula",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "paste",
+  "text": "𑀤𑁂𑀯𑀸𑀦𑀁𑀧𑀺𑀬𑁂 𑀧𑀺𑀬𑀤𑀲𑀺 𑀮𑀸𑀚𑀸 𑀳𑁂𑀯𑀁 𑀆𑀳𑀸",
+  "phonetic": false,
+  "language": "auto",
+  "expect_typed": "𑀤𑁂𑀯𑀸𑀦𑀁𑀧𑀺𑀬𑁂 𑀧𑀺𑀬𑀤𑀲𑀺 𑀮𑀸𑀚𑀸 𑀳𑁂𑀯𑀁 𑀆𑀳𑀸",
+  "expect_kind": "translation",
+  "expect_language": "prakrit",
+  "expect_english_contains": [
+   "King Piyadasi",
+   "says thus"
+  ],
+  "expect_marathi_contains": [
+   "राजा"
+  ]
+ },
+ {
+  "id": "tr_passage_with_unknown_word",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "text",
+  "text": "𑀤𑁂𑀯𑀸𑀦𑀁𑀧𑀺𑀬𑁂 𑀧𑀺𑀬𑀤𑀲𑀺 𑀮𑀸𑀚𑀸 𑀳𑁂𑀯𑀁 𑀆𑀳𑀸 𑀓𑀺𑀢𑀸𑀩𑁆",
+  "language": "auto",
+  "expect_kind": "translation",
+  "expect_english_contains": [
+   "King Piyadasi",
+   "…"
+  ],
+  "expect_notes_contains": [
+   "kitāb"
+  ]
+ },
+ {
+  "id": "tr_names_and_sentence",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "text",
+  "text": "𑀲𑀸𑀇 𑀲𑀮𑁆𑀧𑀼𑀭𑁂\n𑀑𑀫𑁆 𑀲𑀮𑁆𑀧𑀼𑀭𑁂\n𑀲𑀩𑁂 𑀧𑀸𑀡𑀸 𑀦 𑀳𑀦𑁆𑀢𑀯𑀺𑀬𑀸",
+  "language": "auto",
+  "expect_kind": "translation",
+  "expect_english_contains": [
+   "Sai Salpure",
+   "Om Salpure",
+   "No living being should be killed."
+  ],
+  "expect_marathi_contains": [
+   "साई सालपुरे",
+   "मारू नये"
+  ],
+  "expect_notes_contains": [
+   "names"
+  ]
+ },
+ {
+  "id": "tr_language_manual_prakrit",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "text",
+  "text": "𑀤𑁂𑀯𑀸𑀦𑀁𑀧𑀺𑀬𑁂 𑀧𑀺𑀬𑀤𑀲𑀺 𑀮𑀸𑀚𑀸 𑀳𑁂𑀯𑀁 𑀆𑀳𑀸",
+  "language": "prakrit",
+  "expect_language": "prakrit",
+  "expect_notes_contains": [
+   "chosen by the user"
+  ]
+ },
+ {
+  "id": "tr_language_manual_old_tamil",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "text",
+  "text": "𑀤𑁂𑀯𑀸𑀦𑀁𑀧𑀺𑀬𑁂 𑀧𑀺𑀬𑀤𑀲𑀺 𑀮𑀸𑀚𑀸 𑀳𑁂𑀯𑀁 𑀆𑀳𑀸",
+  "language": "old_tamil",
+  "expect_language": "old_tamil",
+  "expect_reading_nonempty": true
+ },
+ {
+  "id": "tr_language_manual_sanskrit",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "text",
+  "text": "𑀤𑁂𑀯𑀸𑀦𑀁𑀧𑀺𑀬𑁂 𑀧𑀺𑀬𑀤𑀲𑀺 𑀮𑀸𑀚𑀸 𑀳𑁂𑀯𑀁 𑀆𑀳𑀸",
+  "language": "sanskrit",
+  "expect_language": "sanskrit",
+  "expect_reading_nonempty": true
+ },
+ {
+  "id": "tr_paste_lumbini_passage",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "paste",
+  "text": "𑀤𑁂𑀯𑀸𑀦𑀁𑀧𑀺𑀬𑁂𑀦 𑀧𑀺𑀬𑀤𑀲𑀺𑀦 𑀮𑀸𑀚𑀺𑀦𑀯𑀻𑀲𑀢𑀺𑀯𑀲𑀸𑀪𑀺𑀲𑀺𑀢𑁂𑀦\n𑀅𑀢𑀦𑀆𑀕𑀸𑀘 𑀫𑀳𑀻𑀬𑀺𑀢𑁂 𑀳𑀺𑀤𑀩𑀼𑀥𑁂𑀚𑀸𑀢 𑀲𑀓𑁆𑀬𑀫𑀼𑀦𑀺𑀢𑀺\n𑀲𑀺𑀮𑀸𑀯𑀺𑀕𑀥𑀪𑀺𑀘𑀸𑀓𑀸𑀳𑀸𑀧𑀺𑀢 𑀲𑀺𑀮𑀸𑀣𑀪𑁂𑀘 𑀉𑀲𑀧𑀸𑀧𑀺𑀢𑁂\n𑀳𑀺𑀤𑀪𑀕𑀯𑀁𑀚𑀸𑀢𑀢𑀺 𑀮𑀼𑀁𑀫𑀺𑀦𑀺𑀕𑀸𑀫𑁂 𑀉𑀩𑀮𑀺𑀓𑁂𑀓𑀝𑁂\n𑀅𑀞𑀪𑀸𑀕𑀺𑀬𑁂𑀘",
+  "phonetic": false,
+  "language": "auto",
+  "expect_typed": "𑀤𑁂𑀯𑀸𑀦𑀁𑀧𑀺𑀬𑁂𑀦 𑀧𑀺𑀬𑀤𑀲𑀺𑀦 𑀮𑀸𑀚𑀺𑀦𑀯𑀻𑀲𑀢𑀺𑀯𑀲𑀸𑀪𑀺𑀲𑀺𑀢𑁂𑀦\n𑀅𑀢𑀦𑀆𑀕𑀸𑀘 𑀫𑀳𑀻𑀬𑀺𑀢𑁂 𑀳𑀺𑀤𑀩𑀼𑀥𑁂𑀚𑀸𑀢 𑀲𑀓𑁆𑀬𑀫𑀼𑀦𑀺𑀢𑀺\n𑀲𑀺𑀮𑀸𑀯𑀺𑀕𑀥𑀪𑀺𑀘𑀸𑀓𑀸𑀳𑀸𑀧𑀺𑀢 𑀲𑀺𑀮𑀸𑀣𑀪𑁂𑀘 𑀉𑀲𑀧𑀸𑀧𑀺𑀢𑁂\n𑀳𑀺𑀤𑀪𑀕𑀯𑀁𑀚𑀸𑀢𑀢𑀺 𑀮𑀼𑀁𑀫𑀺𑀦𑀺𑀕𑀸𑀫𑁂 𑀉𑀩𑀮𑀺𑀓𑁂𑀓𑀝𑁂\n𑀅𑀞𑀪𑀸𑀕𑀺𑀬𑁂𑀘",
+  "expect_kind": "translation",
+  "expect_reading_nonempty": true
+ },
+ {
+  "id": "tr_examples_clear",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "examples"
+ },
+ {
+  "id": "ui_shortcuts",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "shortcuts",
+  "text": "𑀖𑀭",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀖𑀭"
+  ]
+ },
+ {
+  "id": "ui_dialogs_lookup",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "dialogs",
+  "text": "𑀖𑀭",
+  "_modes": 1,
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀖𑀭"
+  ],
+  "expect_dialog_text": {
+   "diagnostics": "\"status\": \"ok\"",
+   "help": "Word Lookup",
+   "about": "Word Lookup"
+  }
+ },
+ {
+  "id": "ui_dialogs_translate",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "dialogs",
+  "text": "𑀤𑁂𑀯𑀸𑀦𑀁𑀧𑀺𑀬𑁂 𑀧𑀺𑀬𑀤𑀲𑀺 𑀮𑀸𑀚𑀸 𑀳𑁂𑀯𑀁 𑀆𑀳𑀸",
+  "_modes": 0,
+  "language": "auto",
+  "expect_kind": "translation",
+  "expect_dialog_text": {
+   "diagnostics": "\"kind\": \"translation\"",
+   "help": "Translate",
+   "about": "Translate"
+  }
+ },
+ {
+  "id": "lk_paste_latin_phonetic_on",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "paste",
+  "text": "ghar pANI",
+  "phonetic": true,
+  "expect_typed": "𑀖𑀭 𑀧𑀸𑀡𑀻",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀖𑀭",
+   "𑀧𑀸𑀡𑀻"
+  ]
+ },
+ {
+  "id": "lk_paste_brahmi_phonetic_on",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "paste",
+  "text": "𑀤𑀕𑀟",
+  "phonetic": true,
+  "expect_typed": "𑀤𑀕𑀟",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀤𑀕𑀟"
+  ]
+ },
+ {
+  "id": "lk_copy_cards",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "copy",
+  "text": "𑀖𑀭 𑀧𑀸𑀡𑀻",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀖𑀭",
+   "𑀧𑀸𑀡𑀻"
+  ]
+ },
+ {
+  "id": "lk_empty_input",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "text",
+  "text": "   ",
+  "expect_status": "empty"
+ },
+ {
+  "id": "tr_paste_brahmi_phonetic_on",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "paste",
+  "text": "𑀤𑁂𑀯𑀸𑀦𑀁𑀧𑀺𑀬𑁂 𑀧𑀺𑀬𑀤𑀲𑀺 𑀮𑀸𑀚𑀸 𑀳𑁂𑀯𑀁 𑀆𑀳𑀸",
+  "phonetic": true,
+  "language": "auto",
+  "expect_typed": "𑀤𑁂𑀯𑀸𑀦𑀁𑀧𑀺𑀬𑁂 𑀧𑀺𑀬𑀤𑀲𑀺 𑀮𑀸𑀚𑀸 𑀳𑁂𑀯𑀁 𑀆𑀳𑀸",
+  "expect_kind": "translation",
+  "expect_english_contains": [
+   "King Piyadasi"
+  ]
+ },
+ {
+  "id": "tr_text_devanagari_input",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "text",
+  "text": "देवानंपिये पियदसि लाजा हेवं आहा",
+  "language": "auto",
+  "expect_kind": "translation",
+  "expect_english_contains": [
+   "King Piyadasi"
+  ]
+ },
+ {
+  "id": "tr_text_iast_input",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "text",
+  "text": "devānaṃpiye piyadasi lājā hevaṃ āhā",
+  "language": "auto",
+  "expect_kind": "translation",
+  "expect_english_contains": [
+   "King Piyadasi"
+  ]
+ },
+ {
+  "id": "tr_text_single_name",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "text",
+  "text": "𑀲𑀸𑀇 𑀲𑀮𑁆𑀧𑀼𑀭𑁂",
+  "language": "auto",
+  "expect_kind": "name",
+  "expect_reading_nonempty": true,
+  "note": "Phase 8: a full name of the names list is shown with its listed spellings",
+  "expect_english_exact": "Sai Salpure",
+  "expect_marathi_exact": "साई सालपुरे"
+ },
+ {
+  "id": "tr_copy_cards",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "copy",
+  "text": "𑀤𑁂𑀯𑀸𑀦𑀁𑀧𑀺𑀬𑁂 𑀧𑀺𑀬𑀤𑀲𑀺 𑀮𑀸𑀚𑀸 𑀳𑁂𑀯𑀁 𑀆𑀳𑀸",
+  "language": "auto",
+  "expect_kind": "translation"
+ },
+ {
+  "id": "tr_empty_input",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "text",
+  "text": "  ",
+  "language": "auto",
+  "expect_error": true
+ },
+ {
+  "id": "ui_launcher_process",
+  "group": "acceptance",
+  "workflow": "app",
+  "mode": "launcher"
+ },
+ {
+  "id": "lk_photo_word",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "photo",
+  "image": "tests/p7_images/print/img/print_00836.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀧𑀸𑀡𑀻"
+  ]
+ },
+ {
+  "id": "lk_drop_photo",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "tests/p7_images/print/img/print_01914.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀖𑀭"
+  ]
+ },
+ {
+  "id": "lk_photo_name",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "photo",
+  "image": "tests/p7_images/names_fresh/img/names_fresh_00000.png",
+  "expect_status": "ok",
+  "expect_name": [
+   "साई सालपुरे"
+  ]
+ },
+ {
+  "id": "lk_photo_out_of_list",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "photo",
+  "image": "tests/p7_images/lookalike/img/lookalike_00551.png",
+  "expect_status": [
+   "not_found",
+   "unreadable",
+   "no_text"
+  ],
+  "expect_reject": true
+ },
+ {
+  "id": "lk_photo_blank",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "photo",
+  "image": "tests/p7_images/negatives/img/negatives_00300.png",
+  "expect_status": [
+   "no_text",
+   "not_found",
+   "unreadable"
+  ],
+  "expect_reject": true
+ },
+ {
+  "id": "lk_stale_switch_photo",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "stale",
+  "image_a": "tests/p7_images/print/img/print_00836.png",
+  "image_b": "tests/p7_images/print/img/print_01914.png"
+ },
+ {
+  "id": "tr_photo_language_manual_sanskrit",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "photo",
+  "image": "tests/p7_images/print/img/print_00836.png",
+  "language": "sanskrit",
+  "expect_language": "sanskrit",
+  "expect_kind": "reading",
+  "expect_reading_nonempty": true,
+  "expect_notes_contains": [
+   "chosen by the user"
+  ]
+ },
+ {
+  "id": "tr_photo_language_manual_old_tamil",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "photo",
+  "image": "tests/p7_images/print/img/print_01914.png",
+  "language": "old_tamil",
+  "expect_language": "old_tamil",
+  "expect_reading_nonempty": true
+ },
+ {
+  "id": "tr_stale_switch_photo",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "stale",
+  "image_a": "tests/p7_images/print/img/print_00836.png",
+  "image_b": "tests/p7_images/print/img/print_01914.png",
+  "language": "auto"
+ },
+ {
+  "id": "tr_photo_inscription_lumbini",
+  "group": "informational",
+  "workflow": "translate",
+  "mode": "photo",
+  "image": "data/photos/lumbini_commons/Lumbini_inscription_(complete).jpg",
+  "language": "auto",
+  "expect_reading_nonempty": true
+ },
+ {
+  "id": "tr_photo_inscription_gujarra_language_prakrit",
+  "group": "informational",
+  "workflow": "translate",
+  "mode": "photo",
+  "image": "data/photos/final_p6/gujarra_rock/gujarra_rock_01.jpg",
+  "language": "prakrit",
+  "expect_language": "prakrit"
+ },
+ {
+  "id": "tr_photo_word_image_in_translate",
+  "group": "informational",
+  "workflow": "translate",
+  "mode": "photo",
+  "image": "tests/p7_images/print/img/print_00836.png",
+  "language": "auto"
+ },
+ {
+  "id": "tr_text_unknown_single_name",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "text",
+  "text": "𑀭𑀸𑀳𑀼𑀮",
+  "language": "auto",
+  "expect_kind": "reading",
+  "expect_reading_nonempty": true,
+  "expect_notes_contains": [
+   "Names, single letters and short fragments"
+  ]
+ },
+ {
+  "id": "tr_text_two_characters",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "text",
+  "text": "𑀔𑀕",
+  "language": "auto",
+  "expect_kind": "reading",
+  "expect_reading_nonempty": true
+ },
+ {
+  "id": "tr_text_english_sentence",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "text",
+  "text": "hello how are you today",
+  "language": "auto",
+  "expect_error": true,
+  "note": "a modern English sentence is refused, not read as Prakrit"
+ },
+ {
+  "id": "tr_multiline_names_prose_exact",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "text",
+  "language": "auto",
+  "text": "𑀲𑀸𑀈 𑀲𑀸𑀮𑀧𑀼𑀭𑁂\n𑀲𑀩𑁂 𑀲𑀢𑁆𑀢𑀸 𑀲𑀼𑀔𑀺𑀢𑀸 𑀳𑁄𑀦𑁆𑀢𑀼\n𑀑𑀫 𑀲𑀸𑀮𑀧𑀼𑀭𑁂\n𑀲𑀩𑁂 𑀧𑀸𑀡𑀸 𑀦 𑀳𑀦𑁆𑀢𑀯𑀺𑀬𑀸",
+  "expect_kind": "translation",
+  "expect_english_exact": "Sai Salpure\nMay all beings be happy.\nOm Salpure\nNo living being should be killed.",
+  "expect_marathi_exact": "साई सालपुरे\nसर्व प्राणी सुखी होवोत।\nओम सालपुरे\nकोणत्याही प्राण्याला मारू नये।"
+ },
+ {
+  "id": "tr_type_phonetic_sentence_beings",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "type",
+  "keys": "sabe satta sukhita hontu",
+  "language": "auto",
+  "expect_kind": "translation",
+  "expect_english_exact": "May all beings be happy.",
+  "expect_marathi_exact": "सर्व प्राणी सुखी होवोत।",
+  "note": "'satta' typed without the length mark is 'beings' next to 'all' and 'happy', never 'seven'"
+ },
+ {
+  "id": "reg_owner_name_screenshot_lookup",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "tests/p8_regression/owner_name_screenshot.png",
+  "expect_status": "ok",
+  "expect_name": [
+   "साई सालपुरे"
+  ]
+ },
+ {
+  "id": "reg_owner_name_screenshot_translate",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "tests/p8_regression/owner_name_screenshot.png",
+  "language": "auto",
+  "expect_kind": [
+   "name"
+  ],
+  "expect_reading_first_line": "𑀲𑀸𑀈 𑀲𑀸𑀮𑀧𑀼𑀭𑁂",
+  "expect_english_contains": [
+   "Sai Salpure"
+  ],
+  "expect_marathi_contains": [
+   "साई सालपुरे"
+  ]
+ },
+ {
+  "id": "reg_clear_lines_render_translate",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "photo",
+  "image": "tests/clear_p6/p6_lines.jpg",
+  "language": "auto",
+  "expect_english_contains": [
+   "Sai Salpure"
+  ],
+  "expect_marathi_contains": [
+   "साई सालपुरे"
+  ],
+  "expect_reading_nonempty": true
+ },
+ {
+  "id": "tr_photo_unrelated_temple_wall",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "photo",
+  "image": "tests/p8_regression/unrelated_tamil_grantha_wall.png",
+  "language": "auto",
+  "expect_no_translation": true,
+  "note": "a non-Brahmi (Tamil/Grantha) temple inscription: no meaning may be invented"
+ },
+ {
+  "id": "tr_photo_unreadable_blur",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "photo",
+  "image": "tests/p8_regression/unreadable_blur.png",
+  "language": "auto",
+  "expect_no_translation": true,
+  "note": "an unreadable photo must be rejected with a message (no reading or meaning invented)"
+ },
+ {
+  "id": "lk_photo_unreadable_blur",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "photo",
+  "image": "tests/p8_regression/unreadable_blur.png",
+  "expect_status": [
+   "no_text",
+   "not_found",
+   "unreadable"
+  ],
+  "expect_reject": true
+ },
+ {
+  "id": "tr_photo_owner_stone_inscription",
+  "group": "informational",
+  "workflow": "translate",
+  "mode": "photo",
+  "image": "tests/p8_regression/owner_stone_screenshot.png",
+  "language": "auto",
+  "expect_reading_nonempty": true
+ },
+ {
+  "id": "tr_photo_web_rubbing_multiline",
+  "group": "informational",
+  "workflow": "translate",
+  "mode": "photo",
+  "image": "tests/p8_regression/web_rubbing_multiline.png",
+  "language": "auto"
+ },
+ {
+  "id": "tr_photo_sarnath_pillar",
+  "group": "informational",
+  "workflow": "translate",
+  "mode": "photo",
+  "image": "data/photos/test_sarnath/Brahmi_pillar_inscription_in_Sarnath.jpg",
+  "language": "auto"
+ },
+ {
+  "id": "tree_money_09_lookup",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/09_jhāḍ.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀛𑀸𑀟"
+  ]
+ },
+ {
+  "id": "tree_money_09_translate",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/09_jhāḍ.png",
+  "language": "auto",
+  "expect_kind": [
+   "word"
+  ],
+  "expect_reading_first_line": "𑀛𑀸𑀟",
+  "expect_english_exact": "jhāḍ — tree, plant",
+  "expect_marathi_exact": "झाड"
+ },
+ {
+  "id": "tree_money_10_lookup",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/10_paisā.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀧𑁃𑀲𑀸"
+  ]
+ },
+ {
+  "id": "tree_money_10_translate",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/10_paisā.png",
+  "language": "auto",
+  "expect_kind": [
+   "word"
+  ],
+  "expect_reading_first_line": "𑀧𑁃𑀲𑀸",
+  "expect_english_exact": "paisā — paisa; money, wealth",
+  "expect_marathi_exact": "पैसा"
+ },
+ {
+  "id": "tr_photo_name_screenshot_language_prakrit",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "photo",
+  "image": "tests/p8_regression/owner_name_screenshot.png",
+  "language": "prakrit",
+  "expect_kind": [
+   "name"
+  ],
+  "expect_english_contains": [
+   "Sai Salpure"
+  ],
+  "expect_marathi_contains": [
+   "साई सालपुरे"
+  ],
+  "note": "manual Prakrit selection: listed names are still recognised"
+ },
+ {
+  "id": "tr_photo_tree_language_sanskrit",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "photo",
+  "image": "data/demo/word50/images/09_jhāḍ.png",
+  "language": "sanskrit",
+  "expect_language": "sanskrit",
+  "expect_reading_nonempty": true,
+  "expect_no_translation": true,
+  "note": "manual Sanskrit selection: the Marathi word list is not used; reading only"
+ },
+ {
+  "id": "ui_shell_controls",
+  "group": "acceptance",
+  "workflow": "app",
+  "mode": "shell",
+  "note": "History, Favorites, Examples, Settings, theme, Target Translation, Key Features tile, Clear All, Latin-key toggle"
+ }
+]

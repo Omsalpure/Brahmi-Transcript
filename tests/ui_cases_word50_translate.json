@@ -1,0 +1,752 @@
+[
+ {
+  "id": "w50tr_01",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/01_hattha.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀳𑀢𑁆𑀣",
+  "expect_english_exact": "hattha — hand",
+  "expect_marathi_exact": "हत्थ — हात"
+ },
+ {
+  "id": "w50tr_02",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/02_dhaṃmalipi.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀥𑀁𑀫𑀮𑀺𑀧𑀺",
+  "expect_english_exact": "dhaṃmalipi — Dhamma inscription, edict on Dhamma",
+  "expect_marathi_exact": "धंमलिपि — धम्मलेख"
+ },
+ {
+  "id": "w50tr_03",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/03_Asoka.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀅𑀲𑁄𑀓",
+  "expect_english_exact": "Asoka — name",
+  "expect_marathi_exact": "अशोक — नाव"
+ },
+ {
+  "id": "w50tr_04",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/04_dhaṃma.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀥𑀁𑀫",
+  "expect_english_exact": "dhaṃma — Dhamma (moral law, righteousness)",
+  "expect_marathi_exact": "धंम — धम्म"
+ },
+ {
+  "id": "w50tr_05",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/05_Simhapura.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀲𑀺𑀁𑀳𑀧𑀼𑀭",
+  "expect_english_exact": "Simhapura — name",
+  "expect_marathi_exact": "सिंहपुर — नाव"
+ },
+ {
+  "id": "w50tr_06",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/06_upāsaka.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀉𑀧𑀸𑀲𑀓",
+  "expect_english_exact": "upāsaka — lay follower of the Buddha, lay worshipper",
+  "expect_marathi_exact": "उपासक"
+ },
+ {
+  "id": "w50tr_07",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/07_dhaṃmalipi.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀥𑀁𑀫𑀮𑀺𑀧𑀺",
+  "expect_english_exact": "dhaṃmalipi — Dhamma inscription, edict on Dhamma",
+  "expect_marathi_exact": "धंमलिपि — धम्मलेख"
+ },
+ {
+  "id": "w50tr_08",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/08_Piyadasi.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀧𑀺𑀬𑀤𑀲𑀺",
+  "expect_english_exact": "Piyadasi — name",
+  "expect_marathi_exact": "प्रियदर्शी — नाव"
+ },
+ {
+  "id": "w50tr_09",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/09_jhāḍ.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀛𑀸𑀟",
+  "expect_english_exact": "jhāḍ — tree, plant",
+  "expect_marathi_exact": "झाड"
+ },
+ {
+  "id": "w50tr_10",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/10_paisā.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀧𑁃𑀲𑀸",
+  "expect_english_exact": "paisā — paisa; money, wealth",
+  "expect_marathi_exact": "पैसा"
+ },
+ {
+  "id": "w50tr_11",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/11_kār.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀓𑀸𑀭",
+  "expect_english_exact": "kār — car",
+  "expect_marathi_exact": "कार"
+ },
+ {
+  "id": "w50tr_12",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/12_pāṇī.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀧𑀸𑀡𑀻",
+  "expect_english_exact": "pāṇī — water",
+  "expect_marathi_exact": "पाणी"
+ },
+ {
+  "id": "w50tr_13",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/13_phūl.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀨𑀽𑀮",
+  "expect_english_exact": "phūl — flower",
+  "expect_marathi_exact": "फूल"
+ },
+ {
+  "id": "w50tr_14",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/14_gāy.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀕𑀸𑀬",
+  "expect_english_exact": "gāy — cow",
+  "expect_marathi_exact": "गाय"
+ },
+ {
+  "id": "w50tr_15",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/15_āī.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀆𑀈",
+  "expect_english_exact": "āī — mother",
+  "expect_marathi_exact": "आई"
+ },
+ {
+  "id": "w50tr_16",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/16_lāl.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀮𑀸𑀮",
+  "expect_english_exact": "lāl — red",
+  "expect_marathi_exact": "लाल"
+ },
+ {
+  "id": "w50tr_17",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/17_don.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀤𑁄𑀦",
+  "expect_english_exact": "don — two",
+  "expect_marathi_exact": "दोन"
+ },
+ {
+  "id": "w50tr_18",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/18_khāṇe.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀔𑀸𑀡𑁂",
+  "expect_english_exact": "khāṇe — to eat",
+  "expect_marathi_exact": "खाणे"
+ },
+ {
+  "id": "w50tr_19",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/19_ghar.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀖𑀭",
+  "expect_english_exact": "ghar — home, house, dwelling, residence",
+  "expect_marathi_exact": "घर"
+ },
+ {
+  "id": "w50tr_20",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/20_nadī.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀦𑀤𑀻",
+  "expect_english_exact": "nadī — river",
+  "expect_marathi_exact": "नदी"
+ },
+ {
+  "id": "w50tr_21",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/21_ghoḍā.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀖𑁄𑀟𑀸",
+  "expect_english_exact": "ghoḍā — horse",
+  "expect_marathi_exact": "घोडा"
+ },
+ {
+  "id": "w50tr_22",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/22_pitā.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀧𑀺𑀢𑀸",
+  "expect_english_exact": "pitā — father",
+  "expect_marathi_exact": "पिता"
+ },
+ {
+  "id": "w50tr_23",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/23_kāḷā.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀓𑀸𑀴𑀸",
+  "expect_english_exact": "kāḷā — black",
+  "expect_marathi_exact": "काळा"
+ },
+ {
+  "id": "w50tr_24",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/24_tīn.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀢𑀻𑀦",
+  "expect_english_exact": "tīn — three",
+  "expect_marathi_exact": "तीन"
+ },
+ {
+  "id": "w50tr_25",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/25_piṇe.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀧𑀺𑀡𑁂",
+  "expect_english_exact": "piṇe — to drink; to drink alcohol",
+  "expect_marathi_exact": "पिणे"
+ },
+ {
+  "id": "w50tr_26",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/26_dūdh.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀤𑀽𑀥",
+  "expect_english_exact": "dūdh — milk; the milky sap of plants; an emulsion of the cocoanut or other oily kernels or seeds",
+  "expect_marathi_exact": "दूध"
+ },
+ {
+  "id": "w50tr_27",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/27_pāūs.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀧𑀸𑀊𑀲",
+  "expect_english_exact": "pāūs — rain",
+  "expect_marathi_exact": "पाऊस"
+ },
+ {
+  "id": "w50tr_28",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/28_vāgh.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀯𑀸𑀖",
+  "expect_english_exact": "vāgh — tiger",
+  "expect_marathi_exact": "वाघ"
+ },
+ {
+  "id": "w50tr_29",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/29_bhāū.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀪𑀸𑀊",
+  "expect_english_exact": "bhāū — brother",
+  "expect_marathi_exact": "भाऊ"
+ },
+ {
+  "id": "w50tr_30",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/30_hirvā.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀳𑀺𑀭𑀯𑀸",
+  "expect_english_exact": "hirvā — green",
+  "expect_marathi_exact": "हिरवा"
+ },
+ {
+  "id": "w50tr_31",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/31_cār.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀘𑀸𑀭",
+  "expect_english_exact": "cār — four",
+  "expect_marathi_exact": "चार"
+ },
+ {
+  "id": "w50tr_32",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/32_jāṇe.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀚𑀸𑀡𑁂",
+  "expect_english_exact": "jāṇe — to go",
+  "expect_marathi_exact": "जाणे"
+ },
+ {
+  "id": "w50tr_33",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/33_dār.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀤𑀸𑀭",
+  "expect_english_exact": "dār — door, gate",
+  "expect_marathi_exact": "दार"
+ },
+ {
+  "id": "w50tr_34",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/34_dagaḍ.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀤𑀕𑀟",
+  "expect_english_exact": "dagaḍ — stone",
+  "expect_marathi_exact": "दगड"
+ },
+ {
+  "id": "w50tr_35",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/35_māñjar.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀫𑀸𑀁𑀚𑀭",
+  "expect_english_exact": "māñjar — cat",
+  "expect_marathi_exact": "मांजर"
+ },
+ {
+  "id": "w50tr_36",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/36_bahīṇ.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀩𑀳𑀻𑀡",
+  "expect_english_exact": "bahīṇ — sister; female cousin",
+  "expect_marathi_exact": "बहीण"
+ },
+ {
+  "id": "w50tr_37",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/37_pivḷā.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀧𑀺𑀯𑀴𑀸",
+  "expect_english_exact": "pivḷā — yellow",
+  "expect_marathi_exact": "पिवळा"
+ },
+ {
+  "id": "w50tr_38",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/38_pāc.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀧𑀸𑀘",
+  "expect_english_exact": "pāc — five",
+  "expect_marathi_exact": "पाच"
+ },
+ {
+  "id": "w50tr_39",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/39_vācṇe.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀯𑀸𑀘𑀡𑁂",
+  "expect_english_exact": "vācṇe — to read; to survive or be saved",
+  "expect_marathi_exact": "वाचणे"
+ },
+ {
+  "id": "w50tr_40",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/40_phaḷ.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀨𑀴",
+  "expect_english_exact": "phaḷ — fruit",
+  "expect_marathi_exact": "फळ"
+ },
+ {
+  "id": "w50tr_41",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/41_vārā.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀯𑀸𑀭𑀸",
+  "expect_english_exact": "vārā — wind",
+  "expect_marathi_exact": "वारा"
+ },
+ {
+  "id": "w50tr_42",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/42_sāp.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀲𑀸𑀧",
+  "expect_english_exact": "sāp — snake; reptile",
+  "expect_marathi_exact": "साप"
+ },
+ {
+  "id": "w50tr_43",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/43_ājī.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀆𑀚𑀻",
+  "expect_english_exact": "ājī — grandmother",
+  "expect_marathi_exact": "आजी"
+ },
+ {
+  "id": "w50tr_44",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/44_niḷā.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀦𑀺𑀴𑀸",
+  "expect_english_exact": "niḷā — blue",
+  "expect_marathi_exact": "निळा"
+ },
+ {
+  "id": "w50tr_45",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/45_sāt.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀲𑀸𑀢",
+  "expect_english_exact": "sāt — seven",
+  "expect_marathi_exact": "सात"
+ },
+ {
+  "id": "w50tr_46",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/46_basṇe.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀩𑀲𑀡𑁂",
+  "expect_english_exact": "basṇe — to sit",
+  "expect_marathi_exact": "बसणे"
+ },
+ {
+  "id": "w50tr_47",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/47_lukha.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀮𑀼𑀔",
+  "expect_english_exact": "lukha — tree",
+  "expect_marathi_exact": "लुख — वृक्ष"
+ },
+ {
+  "id": "w50tr_48",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/48_pavata.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀧𑀯𑀢",
+  "expect_english_exact": "pavata — mountain",
+  "expect_marathi_exact": "पवत — पर्वत"
+ },
+ {
+  "id": "w50tr_49",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/49_miga.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀫𑀺𑀕",
+  "expect_english_exact": "miga — deer",
+  "expect_marathi_exact": "मिग — हरीण"
+ },
+ {
+  "id": "w50tr_50",
+  "group": "acceptance",
+  "workflow": "translate",
+  "mode": "drop",
+  "image": "data/demo/word50/images/50_phala.png",
+  "language": "auto",
+  "expect_kind": [
+   "word",
+   "name"
+  ],
+  "expect_reading_first_line": "𑀨𑀮",
+  "expect_english_exact": "phala — fruit",
+  "expect_marathi_exact": "फल — फळ"
+ }
+]

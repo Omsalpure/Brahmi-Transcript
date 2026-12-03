@@ -1,0 +1,154 @@
+{
+  "_note": "Published readings used ONLY to score outputs after the fact. Never read by page_ocr or translate. Brahmi and transliterations copied as given in the cited Wikipedia tables (fetched 2026-11-28/29); square brackets in transliterations are the editors' restorations of damaged text.",
+  "lumbini": {
+    "title": "Lumbini (Rummindei) Minor Pillar Edict",
+    "role": "development example (Phase 2 tuning used its line 1)",
+    "source": "Wikipedia 'Minor Pillar Edicts' (Lumbini table), adapted from E. Hultzsch, Inscriptions of Asoka (1925), pp. 164-165",
+    "brahmi_lines": [
+      "𑀤𑁂𑀯𑀸𑀦𑀁𑀧𑀺𑀬𑁂𑀦 𑀧𑀺𑀬𑀤𑀲𑀺𑀦 𑀮𑀸𑀚𑀺𑀦𑀯𑀻𑀲𑀢𑀺𑀯𑀲𑀸𑀪𑀺𑀲𑀺𑀢𑁂𑀦",
+      "𑀅𑀢𑀦𑀆𑀕𑀸𑀘 𑀫𑀳𑀻𑀬𑀺𑀢𑁂 𑀳𑀺𑀤𑀩𑀼𑀥𑁂𑀚𑀸𑀢 𑀲𑀓𑁆𑀬𑀫𑀼𑀦𑀺𑀢𑀺",
+      "𑀲𑀺𑀮𑀸𑀯𑀺𑀕𑀥𑀪𑀺𑀘𑀸𑀓𑀸𑀳𑀸𑀧𑀺𑀢 𑀲𑀺𑀮𑀸𑀣𑀪𑁂𑀘 𑀉𑀲𑀧𑀸𑀧𑀺𑀢𑁂",
+      "𑀳𑀺𑀤𑀪𑀕𑀯𑀁𑀚𑀸𑀢𑀢𑀺 𑀮𑀼𑀁𑀫𑀺𑀦𑀺𑀕𑀸𑀫𑁂 𑀉𑀩𑀮𑀺𑀓𑁂𑀓𑀝𑁂",
+      "𑀅𑀞𑀪𑀸𑀕𑀺𑀬𑁂𑀘"
+    ],
+    "transliteration_lines": [
+      "Devānaṃpiyena Piyadasina lājina vīsati-vasābhisitena",
+      "atana āgāca mahīyite hida Budhe jāte Sakyamuni ti",
+      "silā vigaḍabhī cā kālāpita silā-thabhe ca usapāpite",
+      "hida Bhagavaṃ jāte ti Luṃmini-gāme ubalike kaṭe",
+      "aṭha-bhāgiye ca"
+    ],
+    "english": "When King Devanampriya Priyadarsin had been anointed twenty years, he came himself and worshipped (this spot) because the Buddha Shakyamuni was born here. (He) both caused to be made a stone bearing a horse (?) and caused a stone pillar to be set up, (in order to show) that the Blessed one was born here. (He) made the village of Lummini free of taxes, and paying (only) an eighth share (of the produce).",
+    "english_source": "Wikipedia 'Lumbini pillar inscription' (translation attributed to Hultzsch 1925)",
+    "photos": [
+      "photos/lumbini_commons/Lumbini_inscription_(complete).jpg"
+    ]
+  },
+  "nigali_sagar": {
+    "title": "Nigali Sagar (Nigliva) Minor Pillar Edict",
+    "role": "held-out test (not used for development or tuning)",
+    "source": "Wikipedia 'Nigali Sagar' (table 'Nigali Sagar Edict'), citing E. Hultzsch, Inscriptions of Asoka (1925), p. 165, and B. Bidari (2004) p. 87",
+    "brahmi_lines": [
+      "𑀤𑁂𑀯𑀸𑀦𑀁𑀧𑀺𑀬𑁂𑀦 𑀧𑀺𑀬𑀤𑀲𑀺𑀦 𑀮𑀸𑀚𑀺𑀦 𑀘𑁄𑀤𑀲𑀯𑀲𑀸 𑀪𑀺𑀲𑀺𑀢𑁂𑀦",
+      "𑀩𑀼𑀥𑀲 𑀓𑁄𑀦𑀸𑀓𑀫𑀦𑀲 𑀣𑀼𑀩𑁂𑀤𑀼𑀢𑀺𑀬𑀁 𑀯𑀠𑀺𑀢𑁂",
+      "𑀯𑀺𑀲𑀢𑀺𑀯 𑀲𑀸𑀪𑀺𑀲𑀺𑀢𑁂𑀦𑀘 𑀅𑀢𑀦 𑀅𑀕𑀸𑀘 𑀫𑀳𑀻𑀬𑀺𑀢𑁂",
+      "𑀲𑀺𑀮𑀣𑀩𑁂𑀘 𑀉𑀲𑀧𑀧𑀺𑀢𑁂"
+    ],
+    "transliteration_lines": [
+      "Devānam piyena piyadasina lajina chodasavasā [bhisite]na",
+      "Budhasa Konākamanasa thube-dutyam vaḍhite",
+      "[Visativa] sābhisitena ca atana-agāca mahīyite",
+      "[silathabe ca usa] papite"
+    ],
+    "restored_in_brackets": [
+      "bhisite (line 1)",
+      "visativa (line 3)",
+      "silathabe ca usa (line 4)"
+    ],
+    "english": "Beloved of the Gods Priyadarsin in the 14th year of his reign enlarged for the second time the stupa of the Buddha Kanakamuni and in the 20th year of his reign, having come in person, paid reverence and set up a stone pillar.",
+    "english_source": "Wikipedia 'Nigali Sagar' (same table)",
+    "photos": [
+      "photos/nigali_sagar_commons/Nigali_Sagar_Ashokan_inscription.jpg"
+    ]
+  },
+  "girnar_antiyoka": {
+    "title": "Girnar Major Rock Edict II, phrase naming the Greek king Antiochos",
+    "role": "Text-mode test passage (short; a name and a title)",
+    "source": "Wikipedia 'Major Rock Edicts' (caption 'Aṃtiyako Yona Rājā', citing Hultzsch 1925 p. 3)",
+    "brahmi_lines": [
+      "𑀅𑀁𑀢𑀺𑀬𑀓𑁄 𑀬𑁄𑀦 𑀭𑀸𑀚𑀸"
+    ],
+    "transliteration_lines": [
+      "Aṃtiyako Yona Rājā"
+    ],
+    "english": "The Greek king Antiochos",
+    "english_source": "Wikipedia 'Major Rock Edicts' (same caption)"
+  },
+  "sarnath": {
+    "title": "Sarnath Pillar Inscription (Schism Edict)",
+    "role": "FINAL TEST (reserved site)",
+    "source": "E. Hultzsch, Inscriptions of Asoka (CII I, 1925), pp. 161-164 (PDF pages 337-341), text layer of the Commons scan; OCR slips corrected by hand (lip! -> lipi, iyarh -> iyam, tuphakamtikarh -> tuphakamtikam, sarhsalanasi -> samsalanasi). Lines 1-2 are almost entirely lost on the stone (Hultzsch: \"Deva...\", \"e...\"). Hultzsch spelling (ch = c, sh = s); the scan text has no vowel-length marks, so only tolerant (length-insensitive) scores are meaningful.",
+    "hultzsch_lines": [
+      "Deva",
+      "e",
+      "Pata ye kenapi samghe bhetave e chum kho",
+      "[bhikh]u [va bhikh]uni va samgham bh[akha]t[i] s[e] odatani dus[an]i [sa]mnamdhapayiya anavasasi",
+      "avasayiye hevam iyam sasane bhikhu-samghasi cha bhikhuni-samghasi cha vimnapayitaviye",
+      "hevam Devanampiye aha hedisa cha ika lipi tuphakamtikam huvati samsalanasi nikhita",
+      "ikam cha lipim hedisameva upasakanamtikam nikhipatha te pi cha upasaka anuposatham yavu",
+      "etameva sasanam visvamsayitave anuposatham cha dhuvaye ikike mahamate posathaye",
+      "yati etameva sasanam visvamsayitave ajanitave cha avate cha tuphakam ahale",
+      "savata vivasayatha tuphe etena viyamjanena hemeva savesu kota-vishavesu etena",
+      "viyamjanena vivasapayatha"
+    ],
+    "brahmi_lines": [
+      "𑀤𑁂𑀯",
+      "𑀏",
+      "𑀧𑀢 𑀬𑁂 𑀓𑁂𑀦𑀧𑀺 𑀲𑀁𑀖𑁂 𑀪𑁂𑀢𑀯𑁂 𑀏 𑀘𑀼𑀁 𑀔𑁄",
+      "𑀪𑀺𑀔𑀼 𑀯 𑀪𑀺𑀔𑀼𑀦𑀺 𑀯 𑀲𑀁𑀖𑀁 𑀪𑀔𑀢𑀺 𑀲𑁂 𑀑𑀤𑀢𑀦𑀺 𑀤𑀼𑀲𑀦𑀺 𑀲𑀫𑁆𑀦𑀁𑀥𑀧𑀬𑀺𑀬 𑀅𑀦𑀯𑀲𑀲𑀺",
+      "𑀅𑀯𑀲𑀬𑀺𑀬𑁂 𑀳𑁂𑀯𑀁 𑀇𑀬𑀁 𑀲𑀲𑀦𑁂 𑀪𑀺𑀔𑀼 𑀲𑀁𑀖𑀲𑀺 𑀘 𑀪𑀺𑀔𑀼𑀦𑀺 𑀲𑀁𑀖𑀲𑀺 𑀘 𑀯𑀺𑀁𑀦𑀧𑀬𑀺𑀢𑀯𑀺𑀬𑁂",
+      "𑀳𑁂𑀯𑀁 𑀤𑁂𑀯𑀦𑀁𑀧𑀺𑀬𑁂 𑀅𑀳 𑀳𑁂𑀤𑀺𑀲 𑀘 𑀇𑀓 𑀮𑀺𑀧𑀺 𑀢𑀼𑀨𑀓𑀁𑀢𑀺𑀓𑀁 𑀳𑀼𑀯𑀢𑀺 𑀲𑀁𑀲𑀮𑀦𑀲𑀺 𑀦𑀺𑀔𑀺𑀢",
+      "𑀇𑀓𑀁 𑀘 𑀮𑀺𑀧𑀺𑀁 𑀳𑁂𑀤𑀺𑀲𑀫𑁂𑀯 𑀉𑀧𑀲𑀓𑀦𑀁𑀢𑀺𑀓𑀁 𑀦𑀺𑀔𑀺𑀧𑀣 𑀢𑁂 𑀧𑀺 𑀘 𑀉𑀧𑀲𑀓 𑀅𑀦𑀼𑀧𑁄𑀲𑀣𑀁 𑀬𑀯𑀼",
+      "𑀏𑀢𑀫𑁂𑀯 𑀲𑀲𑀦𑀁 𑀯𑀺𑀲𑁆𑀯𑀁𑀲𑀬𑀺𑀢𑀯𑁂 𑀅𑀦𑀼𑀧𑁄𑀲𑀣𑀁 𑀘 𑀥𑀼𑀯𑀬𑁂 𑀇𑀓𑀺𑀓𑁂 𑀫𑀳𑀫𑀢𑁂 𑀧𑁄𑀲𑀣𑀬𑁂",
+      "𑀬𑀢𑀺 𑀏𑀢𑀫𑁂𑀯 𑀲𑀲𑀦𑀁 𑀯𑀺𑀲𑁆𑀯𑀁𑀲𑀬𑀺𑀢𑀯𑁂 𑀅𑀚𑀦𑀺𑀢𑀯𑁂 𑀘 𑀅𑀯𑀢𑁂 𑀘 𑀢𑀼𑀨𑀓𑀁 𑀅𑀳𑀮𑁂",
+      "𑀲𑀯𑀢 𑀯𑀺𑀯𑀲𑀬𑀣 𑀢𑀼𑀨𑁂 𑀏𑀢𑁂𑀦 𑀯𑀺𑀬𑀁𑀚𑀦𑁂𑀦 𑀳𑁂𑀫𑁂𑀯 𑀲𑀯𑁂𑀲𑀼 𑀓𑁄𑀢 𑀯𑀺𑀱𑀯𑁂𑀲𑀼 𑀏𑀢𑁂𑀦",
+      "𑀯𑀺𑀬𑀁𑀚𑀦𑁂𑀦 𑀯𑀺𑀯𑀲𑀧𑀬𑀣"
+    ],
+    "brahmi_note": "Brahmi generated from the transliteration by brahmi_transcript.script.iast_to_brahmi (no published Unicode Brahmi found)",
+    "english": "(A) Devanampriya ... (B) Pataliputra ... (C) the Samgha cannot be divided by any one. (D) But indeed that monk or nun who shall break up the Samgha, should be caused to put on white robes and to reside in a non-residence. (E) Thus this edict must be submitted both to the Samgha of monks and to the Samgha of nuns. (F) Thus speaks Devanampriya: (G) Let one copy of this (edict) remain with you deposited in (your) office; and deposit ye another copy of this very (edict) with the lay-worshippers. (H) These lay-worshippers may come on every fast-day in order to be inspired with confidence in this very edict; and invariably on every fast-day, every Mahamatra (will) come to the fast-day (service) in order to be inspired with confidence in this very edict and to understand (it). (I) And as far as your district (extends), dispatch ye (an officer) everywhere according to the letter of this (edict). (J) In the same way cause (your subordinates) to dispatch (an officer) according to the letter of this (edict) in all the territories (surrounding) forts.",
+    "english_source": "Hultzsch 1925, pp. 162-164 (translation), text layer of the Commons scan",
+    "photos": [
+      "photos/test_sarnath/Brahmi_script_on_Ashoka_Pillar_Sarnath.jpg",
+      "photos/test_sarnath/Brahmi_pillar_inscription_in_Sarnath.jpg"
+    ],
+    "photo_note": "The full photo also shows later (post-Ashokan) inscriptions below the edict; they are not part of the reference.",
+    "photo_lines": {
+      "photos/test_sarnath/Brahmi_script_on_Ashoka_Pillar_Sarnath.jpg": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "photos/test_sarnath/Brahmi_pillar_inscription_in_Sarnath.jpg": [
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  },
+  "barabar_2": {
+    "title": "Barabar Hill, Second Cave-Inscription (Vishvamitra cave)",
+    "role": "FINAL TEST (reserved site; replaces Delhi-Topra)",
+    "source": "Hultzsch 1925, p. 181 (PDF page 369). Lines 1, 3, 4 from the text layer; line 2 is illegible in the text layer and is given in Hultzsch's printed wording (\"[duva]dasa-vasabhisitena iyam\"); glyph count checked against the plate by Claude only. [ajivi] = deliberately effaced on the stone (Hultzsch n. 4).",
+    "hultzsch_lines": [
+      "lajina Piyadasina duva",
+      "dasa-vasabhisitena iyam",
+      "kubha Khalatika-pavatasi",
+      "dina [ajivi]kehi"
+    ],
+    "brahmi_lines": [
+      "𑀮𑀚𑀺𑀦 𑀧𑀺𑀬𑀤𑀲𑀺𑀦 𑀤𑀼𑀯",
+      "𑀤𑀲 𑀯𑀲𑀪𑀺𑀲𑀺𑀢𑁂𑀦 𑀇𑀬𑀁",
+      "𑀓𑀼𑀪 𑀔𑀮𑀢𑀺𑀓 𑀧𑀯𑀢𑀲𑀺",
+      "𑀤𑀺𑀦 𑀅𑀚𑀺𑀯𑀺𑀓𑁂𑀳𑀺"
+    ],
+    "brahmi_note": "Brahmi generated from the transliteration by brahmi_transcript.script.iast_to_brahmi",
+    "english": "By king Priyadarsin, (when he had been) anointed twelve years, this cave in the Khalatika mountain was given to the Ajivikas.",
+    "english_source": "Hultzsch 1925, p. 181",
+    "effaced_on_stone": [
+      "ajivi (Ajivikas)"
+    ],
+    "photos": [
+      "photos/test_barabar/Barabar_caves_Vivaskarma_cave_Ashoka_inscription.jpg"
+    ]
+  },
+  "_test_change_note": "Delhi-Topra was approved as a test candidate but rejected before training: all three real-stone photos on Commons (Delhi-Topra pillar Brahmi and Nagari.jpg; Ashoka Pillar at Feroze Shah Kotla, Delhi 02/03.JPG) show curved partial spans of the circular 7th edict and face edicts whose visible extent could not be matched to the published line text without an expert reading. Replacement: Barabar second cave inscription (complete, 4 lines). Delhi-Topra plates and photos stay reserved and unused."
+}

@@ -1,0 +1,552 @@
+[
+ {
+  "id": "w50_01",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/01_hattha.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀳𑀢𑁆𑀣"
+  ]
+ },
+ {
+  "id": "w50_02",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/02_dhaṃmalipi.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀥𑀁𑀫𑀮𑀺𑀧𑀺"
+  ]
+ },
+ {
+  "id": "w50_03",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/03_Asoka.png",
+  "expect_status": "ok",
+  "expect_name": [
+   "अशोक"
+  ]
+ },
+ {
+  "id": "w50_04",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/04_dhaṃma.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀥𑀁𑀫"
+  ]
+ },
+ {
+  "id": "w50_05",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/05_Simhapura.png",
+  "expect_status": "ok",
+  "expect_name": [
+   "सिंहपुर"
+  ]
+ },
+ {
+  "id": "w50_06",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/06_upāsaka.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀉𑀧𑀸𑀲𑀓"
+  ]
+ },
+ {
+  "id": "w50_07",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/07_dhaṃmalipi.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀥𑀁𑀫𑀮𑀺𑀧𑀺"
+  ]
+ },
+ {
+  "id": "w50_08",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/08_Piyadasi.png",
+  "expect_status": "ok",
+  "expect_name": [
+   "प्रियदर्शी"
+  ]
+ },
+ {
+  "id": "w50_09",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/09_jhāḍ.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀛𑀸𑀟"
+  ]
+ },
+ {
+  "id": "w50_10",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/10_paisā.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀧𑁃𑀲𑀸"
+  ]
+ },
+ {
+  "id": "w50_11",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/11_kār.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀓𑀸𑀭"
+  ]
+ },
+ {
+  "id": "w50_12",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/12_pāṇī.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀧𑀸𑀡𑀻"
+  ]
+ },
+ {
+  "id": "w50_13",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/13_phūl.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀨𑀽𑀮"
+  ]
+ },
+ {
+  "id": "w50_14",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/14_gāy.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀕𑀸𑀬"
+  ]
+ },
+ {
+  "id": "w50_15",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/15_āī.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀆𑀈"
+  ]
+ },
+ {
+  "id": "w50_16",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/16_lāl.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀮𑀸𑀮"
+  ]
+ },
+ {
+  "id": "w50_17",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/17_don.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀤𑁄𑀦"
+  ]
+ },
+ {
+  "id": "w50_18",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/18_khāṇe.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀔𑀸𑀡𑁂"
+  ]
+ },
+ {
+  "id": "w50_19",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/19_ghar.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀖𑀭"
+  ]
+ },
+ {
+  "id": "w50_20",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/20_nadī.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀦𑀤𑀻"
+  ]
+ },
+ {
+  "id": "w50_21",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/21_ghoḍā.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀖𑁄𑀟𑀸"
+  ]
+ },
+ {
+  "id": "w50_22",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/22_pitā.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀧𑀺𑀢𑀸"
+  ]
+ },
+ {
+  "id": "w50_23",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/23_kāḷā.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀓𑀸𑀴𑀸"
+  ]
+ },
+ {
+  "id": "w50_24",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/24_tīn.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀢𑀻𑀦"
+  ]
+ },
+ {
+  "id": "w50_25",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/25_piṇe.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀧𑀺𑀡𑁂"
+  ]
+ },
+ {
+  "id": "w50_26",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/26_dūdh.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀤𑀽𑀥"
+  ]
+ },
+ {
+  "id": "w50_27",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/27_pāūs.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀧𑀸𑀊𑀲"
+  ]
+ },
+ {
+  "id": "w50_28",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/28_vāgh.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀯𑀸𑀖"
+  ]
+ },
+ {
+  "id": "w50_29",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/29_bhāū.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀪𑀸𑀊"
+  ]
+ },
+ {
+  "id": "w50_30",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/30_hirvā.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀳𑀺𑀭𑀯𑀸"
+  ]
+ },
+ {
+  "id": "w50_31",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/31_cār.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀘𑀸𑀭"
+  ]
+ },
+ {
+  "id": "w50_32",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/32_jāṇe.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀚𑀸𑀡𑁂"
+  ]
+ },
+ {
+  "id": "w50_33",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/33_dār.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀤𑀸𑀭"
+  ]
+ },
+ {
+  "id": "w50_34",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/34_dagaḍ.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀤𑀕𑀟"
+  ]
+ },
+ {
+  "id": "w50_35",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/35_māñjar.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀫𑀸𑀁𑀚𑀭"
+  ]
+ },
+ {
+  "id": "w50_36",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/36_bahīṇ.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀩𑀳𑀻𑀡"
+  ]
+ },
+ {
+  "id": "w50_37",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/37_pivḷā.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀧𑀺𑀯𑀴𑀸"
+  ]
+ },
+ {
+  "id": "w50_38",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/38_pāc.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀧𑀸𑀘"
+  ]
+ },
+ {
+  "id": "w50_39",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/39_vācṇe.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀯𑀸𑀘𑀡𑁂"
+  ]
+ },
+ {
+  "id": "w50_40",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/40_phaḷ.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀨𑀴"
+  ]
+ },
+ {
+  "id": "w50_41",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/41_vārā.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀯𑀸𑀭𑀸"
+  ]
+ },
+ {
+  "id": "w50_42",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/42_sāp.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀲𑀸𑀧"
+  ]
+ },
+ {
+  "id": "w50_43",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/43_ājī.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀆𑀚𑀻"
+  ]
+ },
+ {
+  "id": "w50_44",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/44_niḷā.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀦𑀺𑀴𑀸"
+  ]
+ },
+ {
+  "id": "w50_45",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/45_sāt.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀲𑀸𑀢"
+  ]
+ },
+ {
+  "id": "w50_46",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/46_basṇe.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀩𑀲𑀡𑁂"
+  ]
+ },
+ {
+  "id": "w50_47",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/47_lukha.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀮𑀼𑀔"
+  ]
+ },
+ {
+  "id": "w50_48",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/48_pavata.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀧𑀯𑀢"
+  ]
+ },
+ {
+  "id": "w50_49",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/49_miga.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀫𑀺𑀕"
+  ]
+ },
+ {
+  "id": "w50_50",
+  "group": "acceptance",
+  "workflow": "lookup",
+  "mode": "drop",
+  "image": "data/demo/word50/images/50_phala.png",
+  "expect_status": "ok",
+  "expect_brahmi": [
+   "𑀨𑀮"
+  ]
+ }
+]
