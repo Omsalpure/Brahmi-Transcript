@@ -1,4 +1,4 @@
-# ECE-PG-10
+# AI-Based Brahmi Script Recognition and Translation System Using Deep Learning and Computer Vision
 
 ## Problem Statement
 
