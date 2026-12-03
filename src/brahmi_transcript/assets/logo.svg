@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Brahmi Transcript mark: a squeeze/rubbing of a carved stroke on a stone tablet. Original artwork for this project. -->
+  <defs>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EFE8DA"/>
+      <stop offset="1" stop-color="#D9CFBC"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="232" height="232" rx="52" fill="url(#stone)" stroke="#B9AD96" stroke-width="6"/>
+  <!-- rubbing speckle -->
+  <g fill="#B9AD96" opacity="0.55">
+    <circle cx="52" cy="58" r="4"/><circle cx="198" cy="70" r="3"/><circle cx="64" cy="196" r="3"/>
+    <circle cx="206" cy="186" r="4"/><circle cx="90" cy="44" r="2.5"/><circle cx="176" cy="212" r="2.5"/>
+  </g>
+  <!-- carved stroke: ring, stem and a chisel cut, drawn as a groove (shadow + ink) -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#FFFFFF" stroke-width="22" opacity="0.65" transform="translate(4 5)">
+      <circle cx="122" cy="170" r="30"/><path d="M122 140 V60"/><path d="M122 64 H178"/>
+    </g>
+    <g stroke="#2E3180" stroke-width="22">
+      <circle cx="122" cy="170" r="30"/><path d="M122 140 V60"/><path d="M122 64 H178"/>
+    </g>
+  </g>
+</svg>
