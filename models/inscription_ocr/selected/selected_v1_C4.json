@@ -1,0 +1,73 @@
+{
+ "detector": "models/page_ocr/detector_p5a/last.pt",
+ "recognizer": [
+  "models/page_ocr/recognizer_p5a/best.pt",
+  "models/inscription_ocr/recognizer_p6_small/best.pt"
+ ],
+ "params": {
+  "UNCERTAIN_P": 0.5,
+  "LINE_MIN_PGLYPH": 0.45,
+  "GLYPH_MIN_PGLYPH": 0.15,
+  "HEIGHT_RANGE": [
+   0.55,
+   1.7
+  ],
+  "ISOLATED_GAP": 3.0,
+  "GLYPH_POW": 2.0,
+  "EVIDENCE_N": 3.0
+ },
+ "status": "Phase 6 selected pipeline (frozen before the fresh reserved tests)",
+ "selection": {
+  "rule": "development data only: clear_dev (training font), clear_reg5 (Phase 5 reserved clear set, now regression), stone_dev (Lumbini, Nigali Sagar, Sarnath x2, Barabar II)",
+  "candidates": {
+   "C0 Phase 5 (p5a, Phase 5 scale score)": {
+    "clear_dev": 0.982,
+    "clear_reg5": {
+     "line_recall": 0.967,
+     "fp": 2,
+     "char_acc": 0.885
+    },
+    "stone_dev_syllable_error": 0.606
+   },
+   "C1 p5a + Phase 6 scale score (glyph prob squared, evidence n/3)": {
+    "clear_dev": 0.982,
+    "clear_reg5": {
+     "line_recall": 1.0,
+     "fp": 0,
+     "char_acc": 0.879
+    },
+    "stone_dev_syllable_error": 0.606
+   },
+   "C2 p6_small + Phase 6 score": {
+    "clear_dev": 0.973,
+    "clear_dev_line_recall": 0.929,
+    "clear_dev_fp": 2,
+    "clear_reg5": {
+     "line_recall": 1.0,
+     "fp": 0,
+     "char_acc": 0.873
+    },
+    "stone_dev_syllable_error": 0.581
+   },
+   "C3 p6_r18 (ImageNet ResNet-18) + Phase 6 score": {
+    "clear_dev": 0.964,
+    "clear_reg5": {
+     "line_recall": 1.0,
+     "fp": 0,
+     "char_acc": 0.824
+    },
+    "stone_dev_syllable_error": 0.647
+   },
+   "C4 ensemble p5a + p6_small + Phase 6 score (selected)": {
+    "clear_dev": 0.991,
+    "clear_reg5": {
+     "line_recall": 1.0,
+     "fp": 0,
+     "char_acc": 0.885
+    },
+    "stone_dev_syllable_error": 0.592
+   }
+  },
+  "chosen": "C4: best clear-image accuracy, no false lines, second-best stone syllable error (C2 is 0.011 better on stone but adds false lines on clear images)"
+ }
+}

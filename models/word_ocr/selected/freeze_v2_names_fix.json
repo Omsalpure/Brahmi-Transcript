@@ -1,0 +1,25 @@
+{
+ "frozen": "2026-12-01 02:49:09",
+ "thresholds": {
+  "MAX_GAP_TOTAL": 4.0,
+  "MAX_GAP_PER_GLYPH": 3.0,
+  "MARGIN": 1.5,
+  "MIN_MEAN_P": 0.5
+ },
+ "note": "v2: name matching also accepts an unsplit glyph run (found on the names test set; names re-run); app.py compact multi-word display",
+ "files": {
+  "dhamma_lipi/vocab.py": "c75646f94b7af45021e08605b4af9ca01dc2800d",
+  "dhamma_lipi/respond.py": "d81af1ff1ee0f3e440d134cb7400175706e3f4b3",
+  "dhamma_lipi/word_ocr.py": "9cbcbc1c4df82f272a6bb1674efa1011a23c33e7",
+  "dhamma_lipi/app.py": "d060b07ca91975cea8b73318b65e7c1205ce863a",
+  "brahmi_transcript/typing.py": "4681c52a3c0f024230a17a8451ec7bfe0864380a",
+  "brahmi_transcript/phonetic.py": "9a5828f9f0cec904dba1b40836ef77f8673b05c6",
+  "brahmi_transcript/learned_ocr5.py": "5b0012dbd47dc1fa59500d8ed243a1988e438aaa",
+  "phase7/recognizer7.py": "3f6b0ad327927a6fb8539c47b93873c5e151f9a2",
+  "phase7/labels7.py": "0ca7bc93c154b59b5739e16066a3e9d5e5235046",
+  "artifacts/phase7/selected/selected.json": "018c92a6abe2ade9054e771780298a6df5fa7b94",
+  "artifacts/phase7/recognizer_p7a/best.pt": "aef3f16ed6582d3e66f0fc86e74e8c835ee97090",
+  "data/dhamma_lipi_words.csv": "6674b183daa9a0a8e8766b1d6e4616adf0b28e42",
+  "data/dhamma_lipi_names.csv": "4ccc6fa5907c575a9ae45372809a31fb314c051e"
+ }
+}

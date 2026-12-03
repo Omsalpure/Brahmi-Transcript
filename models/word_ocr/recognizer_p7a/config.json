@@ -1,0 +1,30 @@
+{
+ "variant": "p7a",
+ "init": "models/inscription_ocr/recognizer_p6b_conj/best.pt",
+ "epochs": 14,
+ "steps": 300,
+ "batch": 128,
+ "lr": 0.0015,
+ "width": 32,
+ "dropout": 0.3,
+ "seed": 42,
+ "neg_frac": 0.15,
+ "n_train": 100343,
+ "n_train_by_kind": {
+  "synthetic": 4840,
+  "rubbing_plate": 1214,
+  "render_p7": 82980,
+  "photo_real": 237,
+  "clean": 2212,
+  "synthetic_print": 8860
+ },
+ "n_val": {
+  "clean": 437,
+  "rubbing_plate": 43,
+  "photo_manual": 20,
+  "photo_auto": 31,
+  "photo_real": 137,
+  "render_p7": 7458
+ },
+ "best_select": 0.8664647699043575
+}

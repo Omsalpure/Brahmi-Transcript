@@ -1,0 +1,33 @@
+{
+ "frozen": "2026-11-30 23:08:28",
+ "files": {
+  "brahmi_transcript/script.py": "50432ce4f92f5e8f7d4bdb7e7966eac6980ff493",
+  "brahmi_transcript/prakrit.py": "1850e9290bb96e9ba7a1397d7e3292bba5d84b97",
+  "brahmi_transcript/translate.py": "bbb09579d0213897ff04feb9b29012280a8fd50b",
+  "brahmi_transcript/pipeline.py": "a43079ca598af388f9a7ba509c1d9bce008fb203",
+  "brahmi_transcript/learned_ocr5.py": "7129beb35281028dc70b78351f96785f06731703",
+  "brahmi_transcript/app.py": "e7d061ed59f194a9520b739539124fad312296f0",
+  "brahmi_transcript/data/prakrit_stems.tsv": "9077288b26c8e330f9a80d8528c14dd9eabb8cce",
+  "brahmi_transcript/compose.py": "c2c12a5ed523216ea29428788230ab868bce78ae",
+  "brahmi_transcript/languages.py": "56bc17b4e762008d40427a3beef8195727caa129",
+  "brahmi_transcript/phonetic.py": "313e9991f867af9da5856f6453f8b3700b35bc3a",
+  "brahmi_transcript/typing.py": "94d268e0a9cad5d1002e87940baee0522d3ebc94",
+  "brahmi_transcript/data/verb_forms.tsv": "6ce44312230a962383bfad139dffa4a95cee77e4",
+  "brahmi_transcript/data/old_tamil_glossary.tsv": "79b1f94ac054cece51afb42a66608be088f16ab9",
+  "phase6/recognizer6.py": "301d79ce906a829edee00df3141f2b46106961c4",
+  "brahmi_transcript/data/ashokan_lexicon.csv": "83504bc4c4e224b42fafec2eb3caf173a3bf6f12",
+  "brahmi_transcript/data/ashokan_lexicon_p4.csv": "c708423224818750ede53f1c521986d769a7e716",
+  "phase5/recognizer5.py": "16e8c9f2ba4b303b3ddd20829ee248ba7b8f2845",
+  "phase4/detector.py": "591fbdb0743832a69c417643b041f8d29005e992",
+  "phase4/factor_model.py": "df5d4136d857576a6c46f1e86ee26b3cd3e15bb2",
+  "artifacts/phase6/selected/selected.json": "97c1ac7982ebe0cb4d8e9beadc8353e7fdc2d24d",
+  "artifacts/phase5/detector_p5a/last.pt": "78293d39230a7442aaee3d67478afc30039bc4ba",
+  "artifacts/phase5/recognizer_p5a/best.pt": "fc001bbe13fb5c82b7d3da7bc402b49b03b12f94",
+  "artifacts/phase6/recognizer_p6b_conj/best.pt": "07d6f232320dd148fd1a71f7435329f993c48ccd"
+ },
+ "note": "v2.2 = v2 + Text/translation-backend fixes made AFTER the fresh tests were run (no detector, recogniser, OCR parameter or scoring change; OCR outputs are identical to v2). Text mode: (1) translate._joins_lines: a word broken by a line end inside one attested word may be read whole (Barabar duva|dasa = twelve); words joined at a line end stay blocked; the analyser falls back to the next allowed analysis. (2) compose.np_en: an English noun phrase never begins with and/or. Image mode (precision): (3) translate._accept_image: only lexicon-attested spellings (optionally + enclitic) are used for meaning; derived verb/case forms matched on OCR spans are not (Lumbini jatesa -> will cause to be born; Sarnath pathatepi -> from the path); a 2-syllable pronoun-like word + enclitic is not used (Nigali tenaca); 2-syllable pronoun-like words are not used. (4) compose: an Image-mode line of only names/unknowns no longer turns OCR guesses into names (clear_p6b q_passage showed Lahaphevamapha); a partly read OCR clause is rendered as its supported glosses in source order with \u2026 for unread parts, with no roles inferred. Fix (4a) was prompted by an output on the reserved clear set clear_p6b; it does not change the OCR or the character-accuracy figures reported on that set.",
+ "changed_since_v2": [
+  "brahmi_transcript/translate.py",
+  "brahmi_transcript/compose.py"
+ ]
+}

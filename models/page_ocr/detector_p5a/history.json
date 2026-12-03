@@ -1,0 +1,80 @@
+{
+ "hist": [
+  {
+   "epoch": 1,
+   "loss": 0.43741690590977667,
+   "seconds": 51.1
+  },
+  {
+   "epoch": 2,
+   "loss": 0.3888864118605852,
+   "seconds": 28.9
+  },
+  {
+   "epoch": 3,
+   "loss": 0.41664807399113973,
+   "seconds": 24.0
+  },
+  {
+   "epoch": 4,
+   "loss": 0.39426481947302816,
+   "seconds": 22.9
+  },
+  {
+   "epoch": 5,
+   "loss": 0.3358304003874461,
+   "seconds": 22.6
+  },
+  {
+   "epoch": 6,
+   "loss": 0.33464810202519096,
+   "seconds": 22.5
+  },
+  {
+   "epoch": 7,
+   "loss": 0.31257552343110245,
+   "seconds": 22.5
+  },
+  {
+   "epoch": 8,
+   "loss": 0.27694577934841313,
+   "seconds": 22.5
+  },
+  {
+   "epoch": 9,
+   "loss": 0.22847010356684525,
+   "seconds": 22.5
+  },
+  {
+   "epoch": 10,
+   "loss": 0.2084998927389582,
+   "seconds": 22.6
+  },
+  {
+   "epoch": 11,
+   "loss": 0.20616044234484435,
+   "seconds": 22.4
+  },
+  {
+   "epoch": 12,
+   "loss": 0.19565225125600894,
+   "seconds": 22.6
+  }
+ ],
+ "sources": {
+  "negative_texture": 200,
+  "synthetic": 300,
+  "synthetic_clear": 500,
+  "rubbing_plate": 33
+ },
+ "args": {
+  "variant": "p5a",
+  "epochs": 12,
+  "steps": 120,
+  "batch": 12,
+  "lr": 0.001,
+  "width": 16,
+  "seed": 42,
+  "init": "models/glyph_detector/detector_synth_plates/last.pt"
+ }
+}

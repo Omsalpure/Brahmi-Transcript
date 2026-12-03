@@ -1,0 +1,28 @@
+{
+ "frozen": "2026-11-30 22:14:52",
+ "files": {
+  "brahmi_transcript/script.py": "50432ce4f92f5e8f7d4bdb7e7966eac6980ff493",
+  "brahmi_transcript/prakrit.py": "1850e9290bb96e9ba7a1397d7e3292bba5d84b97",
+  "brahmi_transcript/translate.py": "ac4ec5dfe3af23e53c0c92df4aae14a00bdcf0f5",
+  "brahmi_transcript/pipeline.py": "a43079ca598af388f9a7ba509c1d9bce008fb203",
+  "brahmi_transcript/learned_ocr5.py": "7129beb35281028dc70b78351f96785f06731703",
+  "brahmi_transcript/app.py": "e7d061ed59f194a9520b739539124fad312296f0",
+  "brahmi_transcript/data/prakrit_stems.tsv": "9077288b26c8e330f9a80d8528c14dd9eabb8cce",
+  "brahmi_transcript/compose.py": "abf6c5fe39dd4b79d8fd1fdac4c37e9a8875d8b2",
+  "brahmi_transcript/languages.py": "56bc17b4e762008d40427a3beef8195727caa129",
+  "brahmi_transcript/phonetic.py": "313e9991f867af9da5856f6453f8b3700b35bc3a",
+  "brahmi_transcript/typing.py": "94d268e0a9cad5d1002e87940baee0522d3ebc94",
+  "brahmi_transcript/data/verb_forms.tsv": "6ce44312230a962383bfad139dffa4a95cee77e4",
+  "brahmi_transcript/data/old_tamil_glossary.tsv": "79b1f94ac054cece51afb42a66608be088f16ab9",
+  "phase6/recognizer6.py": "e8ef986170c764617ba9792458a1ad3a932d698f",
+  "brahmi_transcript/data/ashokan_lexicon.csv": "83504bc4c4e224b42fafec2eb3caf173a3bf6f12",
+  "brahmi_transcript/data/ashokan_lexicon_p4.csv": "c708423224818750ede53f1c521986d769a7e716",
+  "phase5/recognizer5.py": "9f337f499980e0d697d9e0fb504e9858460b3d1e",
+  "phase4/detector.py": "591fbdb0743832a69c417643b041f8d29005e992",
+  "phase4/factor_model.py": "df5d4136d857576a6c46f1e86ee26b3cd3e15bb2",
+  "artifacts/phase6/selected/selected.json": "c45c92e4f90a8fc913ddfe23efa9b958ee4f009d",
+  "artifacts/phase5/detector_p5a/last.pt": "78293d39230a7442aaee3d67478afc30039bc4ba",
+  "artifacts/phase5/recognizer_p5a/best.pt": "fc001bbe13fb5c82b7d3da7bc402b49b03b12f94",
+  "artifacts/phase6/recognizer_p6_small/best.pt": "d4383192ad0cad099b06b3527d0e6cde5b6aeab2"
+ }
+}

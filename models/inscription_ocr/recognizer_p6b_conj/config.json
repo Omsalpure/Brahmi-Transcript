@@ -1,0 +1,29 @@
+{
+ "variant": "p6b_conj",
+ "arch": "small6",
+ "init": "models/inscription_ocr/recognizer_p6_small/best.pt",
+ "epochs": 10,
+ "steps": 200,
+ "batch": 128,
+ "lr": 0.001,
+ "width": 32,
+ "dropout": 0.3,
+ "seed": 42,
+ "neg_frac": 0.2,
+ "n_train": 17363,
+ "n_train_by_kind": {
+  "photo_real": 237,
+  "synthetic": 4840,
+  "synthetic_print": 8860,
+  "rubbing_plate": 1214,
+  "clean": 2212
+ },
+ "n_val": {
+  "clean": 437,
+  "rubbing_plate": 43,
+  "photo_manual": 20,
+  "photo_auto": 31,
+  "photo_real": 137
+ },
+ "best_select": 0.7707395255565643
+}

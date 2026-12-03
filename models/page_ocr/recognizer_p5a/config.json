@@ -1,0 +1,33 @@
+{
+ "cmd": "train",
+ "variant": "p5a",
+ "manifest": [
+  "datasets/glyph_detector/manifests/recognizer_r1.csv",
+  "datasets/page_ocr/synthetic/crops_print_manifest.csv"
+ ],
+ "synthetic": 1,
+ "epochs": 16,
+ "steps": 200,
+ "batch": 128,
+ "lr": 0.002,
+ "width": 32,
+ "dropout": 0.3,
+ "seed": 42,
+ "neg_frac": 0.2,
+ "init": "",
+ "n_train": 12746,
+ "n_train_by_kind": {
+  "clean": 2212,
+  "synthetic_print": 4480,
+  "rubbing_plate": 1214,
+  "synthetic": 4840
+ },
+ "n_val": {
+  "clean": 437,
+  "rubbing_plate": 43,
+  "photo_manual": 20,
+  "photo_auto": 31
+ },
+ "best_select": 0.8168792128562927,
+ "selection": "mean akshara accuracy over validation-site (Lumbini) real crop groups"
+}

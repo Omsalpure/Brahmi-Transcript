@@ -1,0 +1,24 @@
+{
+ "page_engine": "models/inscription_ocr/selected",
+ "recognizer": "models/word_ocr/recognizer_p7a/best.pt",
+ "thresholds": {
+  "MAX_GAP_TOTAL": 5.0,
+  "MAX_GAP_PER_GLYPH": 3.0,
+  "MARGIN": 1.5,
+  "MIN_MEAN_P": 0.4
+ },
+ "status": "Phase 7 Photo mode: Phase 6 text finding + Phase 7 recogniser p7a + vocabulary matching (thresholds pending dev tuning)",
+ "tuning": {
+  "dev_report": "results/phase7/dev_v5/report.json",
+  "dev_score": {
+   "correct": 234,
+   "ambiguous_ok": 1,
+   "wrong": 0,
+   "false_match": 0,
+   "rejected_words": 15,
+   "n_words": 250,
+   "n_neg": 160
+  },
+  "objective": "0 false matches, 0 wrong words, then most correct"
+ }
+}

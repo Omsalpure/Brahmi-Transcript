@@ -1,0 +1,343 @@
+{
+ "frozen": "2026-12-01 03:27:33",
+ "note": "v3 final: vocabulary 494665cc (6 AI review rounds, 2 manual spelling folds); code-review and completeness fixes; photo wording no_match; thresholds tuned on dev_v4 (MAX_GAP_TOTAL 4, MAX_GAP_PER_GLYPH 3, MARGIN 1.5, MIN_MEAN_P 0.5); name matching accepts an unsplit glyph run (found on the old names set, which is therefore not blind; names_fresh is the blind set)",
+ "freeze_sha1": "5b14bfe219591a01a31a42345c561795b92307ac",
+ "thresholds": {
+  "MAX_GAP_TOTAL": 4.0,
+  "MAX_GAP_PER_GLYPH": 3.0,
+  "MARGIN": 1.5,
+  "MIN_MEAN_P": 0.5
+ },
+ "effective_thresholds": {
+  "MAX_GAP_PER_GLYPH": 3.0,
+  "MAX_GAP_TOTAL": 4.0,
+  "MARGIN": 1.5,
+  "EXTRA_GLYPH": 3.0,
+  "MISSING_AKS": 9.0,
+  "READABLE_P": 0.5,
+  "MIN_GLYPH_P": 0.35,
+  "MIN_MEAN_P": 0.5,
+  "SPLIT_PEN": 1.0,
+  "FRAG_PEN": 1.0
+ },
+ "files": {
+  "DhammaLipi.pyw": "f0283d88049711d7b372f4110b5df608e0fae731",
+  "artifacts/phase5/detector_p5a/last.pt": "78293d39230a7442aaee3d67478afc30039bc4ba",
+  "artifacts/phase5/recognizer_p5a/best.pt": "fc001bbe13fb5c82b7d3da7bc402b49b03b12f94",
+  "artifacts/phase6/recognizer_p6b_conj/best.pt": "07d6f232320dd148fd1a71f7435329f993c48ccd",
+  "artifacts/phase6/selected/selected.json": "97c1ac7982ebe0cb4d8e9beadc8353e7fdc2d24d",
+  "artifacts/phase7/recognizer_p7a/best.pt": "aef3f16ed6582d3e66f0fc86e74e8c835ee97090",
+  "artifacts/phase7/selected/selected.json": "018c92a6abe2ade9054e771780298a6df5fa7b94",
+  "brahmi_transcript/__init__.py": "388e7968b82cdf87fd2de8dfb8863bf9bc1234ce",
+  "brahmi_transcript/app.py": "4e5dab43e47213d0e225f7e0c047038471758916",
+  "brahmi_transcript/assets/logo.ico": "78fe33c08d8061ea59d3f9f0da0b555b273e82e0",
+  "brahmi_transcript/assets/logo.svg": "38ce6c2c28cb51c533dc00c174facabe27ea51c9",
+  "brahmi_transcript/assets/logo_256.png": "18c44c9c06a7523eda9622e337361def354aa508",
+  "brahmi_transcript/assets/logo_64.png": "89c34386dce1e261bc8b072e3eb73d625edc972f",
+  "brahmi_transcript/compose.py": "c2c12a5ed523216ea29428788230ab868bce78ae",
+  "brahmi_transcript/data/ashokan_lexicon.csv": "83504bc4c4e224b42fafec2eb3caf173a3bf6f12",
+  "brahmi_transcript/data/ashokan_lexicon_p4.csv": "c708423224818750ede53f1c521986d769a7e716",
+  "brahmi_transcript/data/old_tamil_glossary.tsv": "79b1f94ac054cece51afb42a66608be088f16ab9",
+  "brahmi_transcript/data/prakrit_stems.tsv": "9077288b26c8e330f9a80d8528c14dd9eabb8cce",
+  "brahmi_transcript/data/prakrit_stems_citations.csv": "ddebd9b00a80bbb1ecc3776ca61f812773bc7852",
+  "brahmi_transcript/data/verb_forms.tsv": "6ce44312230a962383bfad139dffa4a95cee77e4",
+  "brahmi_transcript/languages.py": "56bc17b4e762008d40427a3beef8195727caa129",
+  "brahmi_transcript/learned_ocr.py": "20f2ac0d47a656da403f88ec0bd5b7b11f3235ad",
+  "brahmi_transcript/learned_ocr5.py": "5b0012dbd47dc1fa59500d8ed243a1988e438aaa",
+  "brahmi_transcript/page_ocr.py": "609c30b16b6b64c8a9610f96ccf46c91a3d000cf",
+  "brahmi_transcript/paths.py": "c920f5f9826517838743bdf563fbd59e07cca75b",
+  "brahmi_transcript/phonetic.py": "9a5828f9f0cec904dba1b40836ef77f8673b05c6",
+  "brahmi_transcript/pipeline.py": "a43079ca598af388f9a7ba509c1d9bce008fb203",
+  "brahmi_transcript/prakrit.py": "1850e9290bb96e9ba7a1397d7e3292bba5d84b97",
+  "brahmi_transcript/script.py": "50432ce4f92f5e8f7d4bdb7e7966eac6980ff493",
+  "brahmi_transcript/translate.py": "bbb09579d0213897ff04feb9b29012280a8fd50b",
+  "brahmi_transcript/typing.py": "4681c52a3c0f024230a17a8451ec7bfe0864380a",
+  "data/dhamma_lipi_names.csv": "4ccc6fa5907c575a9ae45372809a31fb314c051e",
+  "data/dhamma_lipi_words.csv": "494665cc7466d55c6507523f9a44d84b76782e17",
+  "dhamma_lipi/__init__.py": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+  "dhamma_lipi/app.py": "02078bdedd1da99a049ee7c52fb9774d24f6dbf9",
+  "dhamma_lipi/respond.py": "1d43d35487964f61336c5d31f106a6ab81e11b03",
+  "dhamma_lipi/vocab.py": "c75646f94b7af45021e08605b4af9ca01dc2800d",
+  "dhamma_lipi/word_ocr.py": "9cbcbc1c4df82f272a6bb1674efa1011a23c33e7",
+  "phase1/common.py": "c732b886a26c28c6032b067cc6f5c1b027e3ec79",
+  "phase1/recognizer.py": "61875a717e83b8fbd9b5f6a7c5c5f851b9fb7074",
+  "phase2/photo_pipeline.py": "de3b1f80143722b44f2aa449b22332f735741915",
+  "phase4/detector.py": "591fbdb0743832a69c417643b041f8d29005e992",
+  "phase4/factor_model.py": "df5d4136d857576a6c46f1e86ee26b3cd3e15bb2",
+  "phase4/sources.py": "c39f33fd14739a5890ae086c588d845548976cf1",
+  "phase5/recognizer5.py": "16e8c9f2ba4b303b3ddd20829ee248ba7b8f2845",
+  "phase6/clusters.py": "72ed5bfdaf8a2bcca5d67a8031d496592d628ba5",
+  "phase6/recognizer6.py": "301d79ce906a829edee00df3141f2b46106961c4",
+  "phase7/labels7.py": "0ca7bc93c154b59b5739e16066a3e9d5e5235046",
+  "phase7/recognizer7.py": "3f6b0ad327927a6fb8539c47b93873c5e151f9a2"
+ },
+ "groups": {
+  "code": [
+   "DhammaLipi.pyw",
+   "brahmi_transcript/__init__.py",
+   "brahmi_transcript/app.py",
+   "brahmi_transcript/compose.py",
+   "brahmi_transcript/languages.py",
+   "brahmi_transcript/learned_ocr.py",
+   "brahmi_transcript/learned_ocr5.py",
+   "brahmi_transcript/page_ocr.py",
+   "brahmi_transcript/paths.py",
+   "brahmi_transcript/phonetic.py",
+   "brahmi_transcript/pipeline.py",
+   "brahmi_transcript/prakrit.py",
+   "brahmi_transcript/script.py",
+   "brahmi_transcript/translate.py",
+   "brahmi_transcript/typing.py",
+   "dhamma_lipi/__init__.py",
+   "dhamma_lipi/app.py",
+   "dhamma_lipi/respond.py",
+   "dhamma_lipi/vocab.py",
+   "dhamma_lipi/word_ocr.py",
+   "phase1/common.py",
+   "phase1/recognizer.py",
+   "phase2/photo_pipeline.py",
+   "phase4/detector.py",
+   "phase4/factor_model.py",
+   "phase4/sources.py",
+   "phase5/recognizer5.py",
+   "phase6/clusters.py",
+   "phase6/recognizer6.py",
+   "phase7/labels7.py",
+   "phase7/recognizer7.py"
+  ],
+  "data": [
+   "data/dhamma_lipi_words.csv",
+   "data/dhamma_lipi_names.csv",
+   "artifacts/phase7/selected/selected.json",
+   "artifacts/phase6/selected/selected.json"
+  ],
+  "checkpoints": [
+   "artifacts/phase7/recognizer_p7a/best.pt",
+   "artifacts/phase5/detector_p5a/last.pt",
+   "artifacts/phase5/recognizer_p5a/best.pt",
+   "artifacts/phase6/recognizer_p6b_conj/best.pt"
+  ],
+  "package_data": [
+   "brahmi_transcript/assets/logo.ico",
+   "brahmi_transcript/assets/logo.svg",
+   "brahmi_transcript/assets/logo_256.png",
+   "brahmi_transcript/assets/logo_64.png",
+   "brahmi_transcript/data/ashokan_lexicon.csv",
+   "brahmi_transcript/data/ashokan_lexicon_p4.csv",
+   "brahmi_transcript/data/old_tamil_glossary.tsv",
+   "brahmi_transcript/data/prakrit_stems.tsv",
+   "brahmi_transcript/data/prakrit_stems_citations.csv",
+   "brahmi_transcript/data/verb_forms.tsv"
+  ]
+ },
+ "imports": {
+  "DhammaLipi.pyw": [
+   "dhamma_lipi/__init__.py",
+   "dhamma_lipi/app.py"
+  ],
+  "brahmi_transcript/__init__.py": [],
+  "brahmi_transcript/app.py": [
+   "brahmi_transcript/__init__.py",
+   "brahmi_transcript/paths.py",
+   "brahmi_transcript/pipeline.py",
+   "brahmi_transcript/translate.py",
+   "brahmi_transcript/typing.py"
+  ],
+  "brahmi_transcript/compose.py": [
+   "brahmi_transcript/__init__.py",
+   "brahmi_transcript/paths.py",
+   "brahmi_transcript/prakrit.py",
+   "brahmi_transcript/script.py"
+  ],
+  "brahmi_transcript/languages.py": [
+   "brahmi_transcript/__init__.py",
+   "brahmi_transcript/paths.py"
+  ],
+  "brahmi_transcript/learned_ocr.py": [
+   "brahmi_transcript/__init__.py",
+   "brahmi_transcript/page_ocr.py",
+   "brahmi_transcript/paths.py",
+   "brahmi_transcript/script.py",
+   "phase4/detector.py",
+   "phase4/factor_model.py"
+  ],
+  "brahmi_transcript/learned_ocr5.py": [
+   "brahmi_transcript/__init__.py",
+   "brahmi_transcript/page_ocr.py",
+   "brahmi_transcript/paths.py",
+   "brahmi_transcript/script.py",
+   "phase4/detector.py",
+   "phase5/recognizer5.py"
+  ],
+  "brahmi_transcript/page_ocr.py": [
+   "brahmi_transcript/__init__.py",
+   "brahmi_transcript/paths.py",
+   "brahmi_transcript/script.py",
+   "phase1/recognizer.py",
+   "phase2/photo_pipeline.py"
+  ],
+  "brahmi_transcript/paths.py": [],
+  "brahmi_transcript/phonetic.py": [
+   "brahmi_transcript/__init__.py",
+   "brahmi_transcript/script.py"
+  ],
+  "brahmi_transcript/pipeline.py": [
+   "brahmi_transcript/__init__.py",
+   "brahmi_transcript/learned_ocr.py",
+   "brahmi_transcript/learned_ocr5.py",
+   "brahmi_transcript/page_ocr.py",
+   "brahmi_transcript/paths.py",
+   "brahmi_transcript/script.py",
+   "brahmi_transcript/translate.py"
+  ],
+  "brahmi_transcript/prakrit.py": [
+   "brahmi_transcript/__init__.py",
+   "brahmi_transcript/paths.py"
+  ],
+  "brahmi_transcript/script.py": [],
+  "brahmi_transcript/translate.py": [
+   "brahmi_transcript/__init__.py",
+   "brahmi_transcript/compose.py",
+   "brahmi_transcript/languages.py",
+   "brahmi_transcript/prakrit.py",
+   "brahmi_transcript/script.py"
+  ],
+  "brahmi_transcript/typing.py": [
+   "brahmi_transcript/__init__.py",
+   "brahmi_transcript/phonetic.py"
+  ],
+  "dhamma_lipi/__init__.py": [],
+  "dhamma_lipi/app.py": [
+   "brahmi_transcript/__init__.py",
+   "brahmi_transcript/app.py",
+   "brahmi_transcript/paths.py",
+   "brahmi_transcript/typing.py",
+   "dhamma_lipi/__init__.py",
+   "dhamma_lipi/respond.py",
+   "dhamma_lipi/vocab.py",
+   "dhamma_lipi/word_ocr.py"
+  ],
+  "dhamma_lipi/respond.py": [
+   "brahmi_transcript/__init__.py",
+   "brahmi_transcript/script.py",
+   "dhamma_lipi/__init__.py",
+   "dhamma_lipi/vocab.py"
+  ],
+  "dhamma_lipi/vocab.py": [
+   "brahmi_transcript/__init__.py",
+   "brahmi_transcript/phonetic.py",
+   "brahmi_transcript/script.py"
+  ],
+  "dhamma_lipi/word_ocr.py": [
+   "brahmi_transcript/__init__.py",
+   "brahmi_transcript/learned_ocr5.py",
+   "brahmi_transcript/page_ocr.py",
+   "brahmi_transcript/script.py",
+   "dhamma_lipi/__init__.py",
+   "dhamma_lipi/vocab.py",
+   "phase4/factor_model.py",
+   "phase7/labels7.py",
+   "phase7/recognizer7.py"
+  ],
+  "phase1/common.py": [],
+  "phase1/recognizer.py": [
+   "phase1/common.py"
+  ],
+  "phase2/photo_pipeline.py": [
+   "phase1/recognizer.py"
+  ],
+  "phase4/detector.py": [
+   "phase4/sources.py"
+  ],
+  "phase4/factor_model.py": [
+   "brahmi_transcript/__init__.py",
+   "brahmi_transcript/script.py",
+   "phase1/common.py",
+   "phase1/recognizer.py"
+  ],
+  "phase4/sources.py": [],
+  "phase5/recognizer5.py": [
+   "phase1/recognizer.py",
+   "phase4/factor_model.py",
+   "phase6/clusters.py",
+   "phase6/recognizer6.py"
+  ],
+  "phase6/clusters.py": [
+   "brahmi_transcript/__init__.py",
+   "brahmi_transcript/script.py",
+   "phase4/factor_model.py"
+  ],
+  "phase6/recognizer6.py": [
+   "phase4/factor_model.py",
+   "phase5/recognizer5.py",
+   "phase6/clusters.py"
+  ],
+  "phase7/labels7.py": [
+   "brahmi_transcript/__init__.py",
+   "brahmi_transcript/script.py"
+  ],
+  "phase7/recognizer7.py": [
+   "brahmi_transcript/__init__.py",
+   "brahmi_transcript/script.py",
+   "phase4/factor_model.py",
+   "phase5/recognizer5.py",
+   "phase6/clusters.py",
+   "phase6/recognizer6.py",
+   "phase7/labels7.py"
+  ]
+ },
+ "shadowed_module_names": {},
+ "test_sets": {
+  "tests/p7_images/dev/expected.csv": {
+   "sha1": "695b179b8da02d085e7e6e0b2242423d68d936f3",
+   "rows": 410
+  },
+  "tests/p7_images/handwriting/expected.csv": {
+   "sha1": "c9841ee9e7fc7195010bdb529417b62d0e9e19dc",
+   "rows": 464
+  },
+  "tests/p7_images/inscription/expected.csv": {
+   "sha1": "8ab1f762e57e8d50cfd39c9760aa6aa34f8cc916",
+   "rows": 6
+  },
+  "tests/p7_images/lookalike/expected.csv": {
+   "sha1": "3b5049d06351d88c355cbbba1cb4fde21d92fc0f",
+   "rows": 1015
+  },
+  "tests/p7_images/names/expected.csv": {
+   "sha1": "3bdd85df1b64505a1a2e16b00b70f9ba186e95e0",
+   "rows": 18
+  },
+  "tests/p7_images/names_fresh/expected.csv": {
+   "sha1": "c5ecaad14496813274986cd33431711c1b98ce20",
+   "rows": 24
+  },
+  "tests/p7_images/negatives/expected.csv": {
+   "sha1": "9a9aaff2c0d10b5463bc260f7edfe0446f31d66b",
+   "rows": 360
+  },
+  "tests/p7_images/print/expected.csv": {
+   "sha1": "c2247d5142e55b2d948f9df3cf428ebd41c2aabf",
+   "rows": 3000
+  },
+  "tests/p7_images/robust/expected.csv": {
+   "sha1": "d061a2072ae90e2885162ceb85e771015cced3c4",
+   "rows": 300
+  },
+  "tests/p7_images/unseen_font/expected.csv": {
+   "sha1": "ecfd8b42d6afc65218bf329f200ec177c2181fc2",
+   "rows": 1502
+  }
+ },
+ "env": {
+  "python": "3.13.7",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.14.1+cu126",
+  "torchvision": "0.29.1+cu126",
+  "numpy": "2.5.4",
+  "opencv-python-headless": "5.1.0.95",
+  "pillow": "13.0.0",
+  "PySide6": "6.12.0"
+ },
+ "method": "static AST import walk (incl. lazy imports) from DhammaLipi.pyw, dhamma_lipi/__init__.py, dhamma_lipi/app.py, dhamma_lipi/respond.py, dhamma_lipi/vocab.py, dhamma_lipi/word_ocr.py; search path ., phase1, phase2, phase4, phase5, phase6, phase7"
+}

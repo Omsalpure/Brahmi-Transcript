@@ -1,0 +1,97 @@
+{
+ "detector": "models/page_ocr/detector_p5a/last.pt",
+ "recognizer": [
+  "models/page_ocr/recognizer_p5a/best.pt",
+  "models/inscription_ocr/recognizer_p6b_conj/best.pt"
+ ],
+ "params": {
+  "UNCERTAIN_P": 0.5,
+  "LINE_MIN_PGLYPH": 0.45,
+  "GLYPH_MIN_PGLYPH": 0.15,
+  "HEIGHT_RANGE": [
+   0.55,
+   1.7
+  ],
+  "ISOLATED_GAP": 3.0,
+  "GLYPH_POW": 2.0,
+  "EVIDENCE_N": 3.0
+ },
+ "status": "Phase 6 selected pipeline v2 (frozen before tests/clear_p6b and photos/final_p6)",
+ "selection": {
+  "rule": "development data only: clear_dev (training font), clear_reg5 (Phase 5 reserved clear set, now regression), stone_dev (Lumbini, Nigali Sagar, Sarnath x2, Barabar II)",
+  "candidates": {
+   "C0 Phase 5 (p5a, Phase 5 scale score)": {
+    "clear_dev": 0.982,
+    "clear_reg5": {
+     "line_recall": 0.967,
+     "fp": 2,
+     "char_acc": 0.885
+    },
+    "stone_dev_syllable_error": 0.606
+   },
+   "C1 p5a + Phase 6 scale score (glyph prob squared, evidence n/3)": {
+    "clear_dev": 0.982,
+    "clear_reg5": {
+     "line_recall": 1.0,
+     "fp": 0,
+     "char_acc": 0.879
+    },
+    "stone_dev_syllable_error": 0.606
+   },
+   "C2 p6_small + Phase 6 score": {
+    "clear_dev": 0.973,
+    "clear_dev_line_recall": 0.929,
+    "clear_dev_fp": 2,
+    "clear_reg5": {
+     "line_recall": 1.0,
+     "fp": 0,
+     "char_acc": 0.873
+    },
+    "stone_dev_syllable_error": 0.581
+   },
+   "C3 p6_r18 (ImageNet ResNet-18) + Phase 6 score": {
+    "clear_dev": 0.964,
+    "clear_reg5": {
+     "line_recall": 1.0,
+     "fp": 0,
+     "char_acc": 0.824
+    },
+    "stone_dev_syllable_error": 0.647
+   },
+   "C4 ensemble p5a + p6_small + Phase 6 score (selected)": {
+    "clear_dev": 0.991,
+    "clear_reg5": {
+     "line_recall": 1.0,
+     "fp": 0,
+     "char_acc": 0.885
+    },
+    "stone_dev_syllable_error": 0.592
+   }
+  },
+  "chosen": "C4: best clear-image accuracy, no false lines, second-best stone syllable error (C2 is 0.011 better on stone but adds false lines on clear images)",
+  "round2": {
+   "reason": "v1 (C4) was tested on the first fresh clear set (tests/clear_p6): 83.1% characters (printed 79.7%); errors were missing conjuncts and font-shape confusions. A conjunct (subjoined consonant) head was added (p6b_conj); that set is now development data.",
+   "candidates": {
+    "C4 v1": {
+     "clear_dev": 0.991,
+     "clear_reg5": 0.885,
+     "clear_test6": 0.831,
+     "stone_dev": 0.592
+    },
+    "C5 ensemble p5a + p6b_conj (selected)": {
+     "clear_dev": 0.991,
+     "clear_reg5": 0.879,
+     "clear_test6": 0.831,
+     "stone_dev": 0.571
+    },
+    "C6 p6b_conj alone": {
+     "clear_dev": 0.991,
+     "clear_reg5": 0.855,
+     "clear_test6": 0.831,
+     "stone_dev": 0.573
+    }
+   },
+   "chosen": "C5: best stone syllable error, clear images as good as C4 (within 0.006), adds conjunct output"
+  }
+ }
+}
