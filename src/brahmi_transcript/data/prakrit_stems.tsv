@@ -1,0 +1,425 @@
+# Ashokan Prakrit stem lexicon (Phase 5). One stem per row; inflected forms are produced by brahmi_transcript/prakrit.py.
+# Columns: lemma (IAST, eastern spelling where usual) | pos | en | mr | skt (Sanskrit equivalent) | variants (other spellings, '/') | note
+# pos: n = a-stem masc/neut noun, nf = ā/ī-stem feminine, ni = i-stem, nu = u-stem, name = proper name (a/i-stem),
+#      adj = adjective (a-stem), pron/ind/num = fixed forms (listed with their own gloss; no inflection),
+#      v = verb root (en "base;past participle", mr "present 3sg;past;should;absolutive")
+# English glosses follow Hultzsch 1925 (CII I translations) and Woolner 1924 (Asoka Text and Glossary II); the citation
+# columns are filled by tools/cite_lexicon.py. Marathi glosses are drafts written for this build, pending a reviewer.
+lemma	pos	en	mr	skt	variants	note
+dhaṃma	n	dhamma (moral law)	धम्म (नीतिधर्म)	dharma	dhrama/dharma/dhama
+dhaṃmalipi	ni	dhamma edict|dhamma edicts	धम्मलेख	dharmalipi	dhrammalipi/dhammalipi
+lipi	ni	writing|writings	लेख	lipi	dipi
+devānaṃpiya	name	Devānaṃpiya (Beloved of the Gods)	देवानांप्रिय (देवांचा प्रिय)	devānāṃpriya	devānaṃpriya/devanapiya/devanapriya
+piyadasi	name	Piyadasi	प्रियदर्शी	priyadarśin	priyadasi/piyadassi/priyadarśi
+asoka	name	Asoka	अशोक	aśoka	asoka/aśoka
+lāja	n	king|kings	राजा	rājan	rāja/rājā
+lājā	form	king	राजा	rājā	rājā/rāja/lāja
+lājine	form	by the king	राजाने	rājñā	lājinā/rājine/rāñā/raño/lājina
+lāñe	form	of the king	राजाचे	rājñaḥ	rāño/lājine
+mahāmāta	n	Mahāmātra (high official)|Mahāmātras (high officials)	महामात्र (उच्च अधिकारी)	mahāmātra	mahāmātra/mahamata
+lajūka	n	Rājūka (officer)|Rājūkas (officers)	रज्जुक (अधिकारी)	rajjuka	lājūka/rajūka/lajuka
+yuta	n	Yukta (officer)|Yuktas (officers)	युक्त (अधिकारी)	yukta	yukta
+pulisa	n	agent|agents	अधिकारी	puruṣa	purisa/pulusa
+paṭivedaka	n	reporter|reporters	वार्ताहर	prativedaka	paṭivedaka
+pativedanā	nf	report|reports	वार्ता	prativedanā	paṭivedanā
+jana	n	people	लोक	jana
+loka	n	world|people	जग	loka
+pāna	n	living being|living beings	प्राणी	prāṇa	prāṇa/pāṇa	PTS p.451 pāṇa "living being, life, creature"
+bhūta	n	being|beings	प्राणी	bhūta
+jīva	n	living creature|living creatures	जीव	jīva
+munisa	n	man|men	मनुष्य	manuṣya	manusa/manussa/manuśa
+pasu	nu	animal|animals	पशू	paśu	paśu
+pakhi	ni	bird|birds	पक्षी	pakṣin	pakhī/pakṣi
+miga	n	deer|deer	हरीण	mṛga	maga/mṛga
+maccha	n	fish|fish	मासा	matsya	macha/maccha
+cikisā	nf	medical treatment|medical treatments	उपचार	cikitsā	cikīchā/cikichā
+osadha	n	medicinal herb|medicinal herbs	औषधी	auṣadha	osudha/oṣadha
+mūla	n	root|roots	मूळ	mūla
+phala	n	fruit|fruits	फळ	phala
+lukha	n	tree|trees	वृक्ष	vṛkṣa	rukha/vrachha
+magga	n	road|roads	रस्ता	mārga	maga/māga
+nigoha	n	banyan tree|banyan trees	वड	nyagrodha	nigodha
+aṃbāvaḍikā	nf	mango grove|mango groves	आमराई	āmravāṭikā	aṃbāvaḍika
+udupāna	n	well|wells	विहीर	udapāna	udapāna
+nimisiḍhayā	nf	rest house|rest houses	विश्रामगृह	niṣadyā	nisidhiyā
+āpāna	n	watering place|watering places	पाणपोई	āpāna	apāna
+chāyā	nf	shade	सावली	chāyā
+dāna	n	gift|gifts	दान	dāna
+dāsa	n	slave|slaves	दास	dāsa
+bhataka	n	servant|servants	नोकर	bhṛtaka
+dāsabhataka	n	slaves and servants	दास व नोकर	dāsabhṛtaka
+mātā	nf	mother|mothers	आई	mātṛ	mātu
+pitā	form	father	वडील	pitā	pita
+mātāpitu	nu	mother and father	आई-वडील	mātāpitṛ	mātāpitā
+mita	n	friend|friends	मित्र	mitra	mitra/mitta
+saṃthuta	n	acquaintance|acquaintances	परिचित	saṃstuta	saṃstuta/saṃstava
+nātika	n	relative|relatives	नातेवाईक	jñātika	ñātika/nāti
+bābhana	n	Brahmin|Brahmins	ब्राह्मण	brāhmaṇa	baṃbhana/bamhaṇa/brāhmaṇa/bābhaṇa
+samana	n	ascetic|ascetics	श्रमण	śramaṇa	śramaṇa/samaṇa/sramaṇa
+pāsaṃḍa	n	sect|sects	पंथ	pāṣaṇḍa	pāsaṃda/prāsaṃḍa
+saṃgha	n	Saṃgha (the monastic order)	संघ	saṃgha	saṃgha/sagha
+bhikhu	nu	monk|monks	भिक्षू	bhikṣu	bhikkhu/bhikṣu
+bhikhunī	nf	nun|nuns	भिक्षुणी	bhikṣuṇī	bhikhuni/bhikkhunī
+upāsaka	n	lay worshipper|lay worshippers	उपासक	upāsaka
+upāsikā	nf	laywoman|laywomen	उपासिका	upāsikā
+budha	n	Buddha	बुद्ध	buddha	buddha
+bhagavat	form	the Blessed One	भगवान	bhagavat	bhagavaṃ/bhagavata/bhagavatā/bhagavatena
+sakyamuni	name	Sakyamuni	शाक्यमुनी	śākyamuni	sakyamunī/śakyamuni
+konākamana	name	the Buddha Konākamana	कोनागमन बुद्ध	kanakamuni	konakamana/konāgamana
+thūpa	n	stupa|stupas	स्तूप	stūpa	thuba/thūba/stūpa
+silā	nf	stone|stones	शिला (दगड)	śilā	śilā
+thaṃbha	n	pillar|pillars	स्तंभ	stambha	thabha/thambha/stambha
+silāthaṃbha	n	stone pillar|stone pillars	शिलास्तंभ	śilāstambha	silāthabha
+gāma	n	village|villages	गाव	grāma	grāma
+lummini	name	Lummini	लुम्मिनी	lumbinī	luṃmini/lumbini
+ubalika	adj	free of taxes	करमुक्त	udbalika	ubalike
+bali	ni	tax|taxes	कर	bali
+bhāga	n	share|shares	भाग	bhāga
+aṭhabhāgiya	adj	paying an eighth share	आठवा हिस्सा देणारे	aṣṭabhāgika	aṭhabhāgiye/athabhagiya
+vasa	n	year|years	वर्ष	varṣa	vassa/varṣa/vāsa
+abhisita	adj	consecrated	अभिषिक्त	abhiṣikta	abhisitta/abhiṣita
+vasābhisita	adj	consecrated (for) years	अभिषेकानंतर (वर्षे)	varṣābhiṣikta	vasābhisitena
+vijaya	n	conquest|conquests	विजय	vijaya
+dhaṃmavijaya	n	conquest by dhamma	धम्मविजय	dharmavijaya
+kaliṃga	name	Kaliṅga	कलिंग	kaliṅga	kalinga/kaliga
+yona	n	Greek|Greeks	यवन (ग्रीक)	yavana
+aṃtiyoga	name	Antiochus	अंतियोक	antiyoka	aṃtiyoka/antiyoga
+tulamaya	name	Ptolemy	तुरमय (टॉलेमी)	turamaya	turamaya
+aṃtekina	name	Antigonus	अंतेकिन	antekina	aṃtikini
+maka	name	Magas	मग	maga	maga
+alikasudala	name	Alexander	अलिकसुंदर	alikasundara	alikasudara
+coḍa	n	Cola|Colas	चोळ	coḍa	coda
+paṃḍiya	n	Pāṇḍya|Pāṇḍyas	पांड्य	pāṇḍya	padiya
+aṭavi	ni	forest people	वनवासी	aṭavī	aṭavī
+vijita	n	dominion|dominions	राज्य	vijita	vijitaṃ
+janapada	n	country|countries	जनपद (प्रदेश)	janapada
+desa	n	region|regions	देश	deśa	deśa
+nagala	n	city|cities	नगर	nagara	nagara
+nagalaka	n	city magistrate|city magistrates	नगराध्यक्ष	nāgaraka	nagaravyohālaka
+āhāla	n	district|districts	प्रदेश	āhāra	āhāra
+koṭavisava	n	fort district|fort districts	किल्ल्यांचा प्रदेश	koṭaviṣaya	kotavisava
+olodhana	n	women's quarters	अंतःपुर	avarodhana	orodhana
+kumāla	n	prince|princes	राजकुमार	kumāra	kumāra
+devī	nf	queen|queens	राणी	devī	devi
+pajā	nf	subjects (children)	प्रजा	prajā	praja
+puta	n	son|sons	पुत्र	putra	putra/putta
+napāta	n	grandson|grandsons	नातू	naptṛ	nati/natāle
+panāti	ni	great-grandson|great-grandsons	पणतू	pranaptṛ	panati
+kapa	n	eon	कल्प (युग)	kalpa	kalpa/kappa
+hita	n	welfare	हित	hita
+sukha	n	happiness	सुख	sukha
+dukha	n	suffering	दुःख	duḥkha
+pāpa	n	evil|evils	पाप	pāpa
+puṃña	n	merit	पुण्य	puṇya	puña/puñña
+kayāna	n	good deed|good deeds	कल्याण (सत्कर्म)	kalyāṇa	kalāna/kalyāṇa/kayāṇa
+āsinava	n	passion|passions	विकार	āsrava	āsrava/āsinava
+caṃḍiya	n	fierceness	क्रूरता	cāṇḍya
+niṭhuliya	n	cruelty	निष्ठुरता	naiṣṭhurya
+kodha	n	anger	क्रोध	krodha
+māna	n	pride	गर्व	māna
+isyā	nf	envy	मत्सर	īrṣyā	īsyā
+sayama	n	self-control	संयम	saṃyama	saṃyama/saṃyame
+bhāvasudhi	ni	purity of heart	मनःशुद्धी	bhāvaśuddhi	bhāvasudhī
+kataṃñatā	nf	gratitude	कृतज्ञता	kṛtajñatā	kataññatā
+daḍhabhatitā	nf	firm devotion	दृढ भक्ती	dṛḍhabhaktitā
+dayā	nf	compassion	दया	dayā
+soceya	n	purity	शुचिता	śauceya	soca
+saca	n	truth	सत्य	satya	sacca
+mādava	n	gentleness	मृदुता	mārdava
+sādhava	n	goodness	साधुता	sādhava
+susūsā	nf	obedience	सेवा (आज्ञापालन)	śuśrūṣā	sususā/suśrūṣā
+apaciti	ni	reverence	आदर	apaciti
+saṃpaṭipati	ni	proper conduct	योग्य आचरण	sampratipatti	sampaṭipati
+anusathi	ni	instruction|instructions	शिकवण	anuśiṣṭi	anusaṭhi/anuśāsti
+anusāsana	n	instruction	अनुशासन	anuśāsana
+sāsana	n	order|orders	आज्ञा	śāsana	sasana
+vacana	n	word|words	वचन	vacana
+kaṃma	n	work|works	कर्म	karman	kamma/karma
+uṭhāna	n	exertion	उद्योग (परिश्रम)	utthāna	uthāna
+palakama	n	effort	पराक्रम	parākrama	parākrama
+usāha	n	energy	उत्साह	utsāha	ussāha
+bhaya	n	fear	भय	bhaya
+samāja	n	festival assembly|festival assemblies	समाज (मेळावा)	samāja
+maṃgala	n	ceremony|ceremonies	मंगलकार्य	maṅgala	magala
+āvāha	n	marriage (of sons)	विवाह (आवाह)	āvāha
+vivāha	n	marriage (of daughters)	विवाह	vivāha
+pavāsa	n	journey|journeys	प्रवास	pravāsa
+vihālayātā	nf	pleasure tour|pleasure tours	विहारयात्रा	vihārayātrā	vihārayātrā
+dhaṃmayātā	nf	dhamma tour|dhamma tours	धम्मयात्रा	dharmayātrā
+saṃbodhi	ni	Enlightenment	संबोधी	saṃbodhi	sabodhi
+divasa	n	day|days	दिवस	divasa
+kāla	n	time|times	काळ	kāla
+aṃtala	n	interval|intervals	मध्यंतर	antara	aṃtara
+pakha	n	fortnight|fortnights	पंधरवडा	pakṣa	pakhāye
+cātuṃmāsī	nf	four-month season|four-month seasons	चातुर्मास	cāturmāsī	cātummāsī
+puṃnamāsī	nf	full-moon day|full-moon days	पौर्णिमा	pūrṇamāsī	punamāsī
+uposatha	n	fast day|fast days	उपोसथ (उपवासाचा दिवस)	upavasatha	posatha
+upavāsa	n	fast|fasts	उपवास	upavāsa
+tisa	name	Tissa (asterism)	तिष्य नक्षत्र	tiṣya	tiṣya
+punāvasu	nu	Punarvasu (asterism)	पुनर्वसू नक्षत्र	punarvasu
+anāvāsa	n	non-residence	अनिवास (विहाराबाहेर)	anāvāsa
+āvāsa	n	residence	निवास	āvāsa
+dusa	n	robe|robes	वस्त्र	dūṣya	dūsa
+odāta	adj	white	पांढरे	avadāta
+kubhā	nf	cave|caves	गुहा	guhā	kubha/guhā
+pavata	n	mountain|mountains	पर्वत	parvata	pabata
+khalatika	name	Khalatika	खलतिक	khalatika
+ājīvika	n	Ājīvika (ascetic)|Ājīvikas	आजीविक	ājīvika
+sālika	n	myna bird|myna birds	मैना	sārikā
+suka	n	parrot|parrots	पोपट	śuka
+haṃsa	n	goose|geese	हंस	haṃsa
+kapota	n	pigeon|pigeons	कबूतर	kapota
+gone	form	cow	गाय	go
+ajaka	n	goat|goats	बकरी	ajaka	ajā
+eḍaka	n	ram|rams	मेंढा	eḍaka
+sūkala	n	pig|pigs	डुक्कर	sūkara	sukala
+kukuṭa	n	cock|cocks	कोंबडा	kukkuṭa
+tusa	n	chaff	भुसा	tuṣa
+nāga	n	elephant|elephants	हत्ती	nāga
+vana	n	forest|forests	वन	vana
+mahānasa	n	kitchen|kitchens	स्वयंपाकघर	mahānasa
+sūpa	n	curry|curries	कालवण	sūpa
+ālaṃbha	n	slaughter	हत्या	ālambha	ārambha/ālabha
+anālaṃbha	n	non-slaughter	अहिंसा (प्राणिहत्या न करणे)	anārambha	anālabha/anārambha
+avihisā	nf	non-injury	अहिंसा	avihiṃsā	avihiṃsā
+vihisā	nf	injury	हिंसा	vihiṃsā
+saṃvibhāga	n	sharing	वाटणी	saṃvibhāga
+dhaṃmadāna	n	gift of dhamma	धम्मदान	dharmadāna
+dhaṃmasaṃstava	n	acquaintance in dhamma	धम्मपरिचय	dharmasaṃstava
+dhaṃmasaṃvibhāga	n	sharing of dhamma	धम्मवाटणी	dharmasaṃvibhāga
+dhaṃmasaṃbaṃdha	n	kinship in dhamma	धम्मसंबंध	dharmasaṃbandha
+dhaṃmamahāmāta	n	Mahāmātra of dhamma|Mahāmātras of dhamma	धम्ममहामात्र	dharmamahāmātra
+dhaṃmaghosa	n	sound of dhamma	धम्मघोष	dharmaghoṣa
+bhelighosa	n	sound of the war-drum	रणदुंदुभीचा घोष	bherīghoṣa	bherīghosa
+vimāna	n	celestial chariot|celestial chariots	विमान	vimāna
+hasti	ni	elephant|elephants	हत्ती	hastin	hasthi
+agikhaṃdha	n	mass of fire	अग्निस्तंभ	agniskandha	aggikhaṃdha
+diviya	adj	divine	दिव्य	divya
+lūpa	n	form|forms	रूप	rūpa	rūpa
+svaga	n	heaven	स्वर्ग	svarga	svarga/suvaga
+paraloka	n	the next world	परलोक	paraloka	palaloka
+hidaloka	n	this world	इहलोक	ihaloka
+mokha	adj	chief	मुख्य	mukhya	mokhya
+kammaṃta	n	business	कामकाज	karmānta
+viyohāla	n	judicial proceeding|judicial proceedings	न्यायव्यवहार	vyavahāra	vyavahāra/viyohala
+daṃḍa	n	punishment|punishments	दंड (शिक्षा)	daṇḍa	daṃda
+baṃdhana	n	imprisonment	कारावास	bandhana	badhana
+vadha	n	execution	वध	vadha
+āyuti	ni	stay of execution	स्थगिती (सवलत)	āyukti
+paliboddha	n	obstacle	अडथळा	paribodha	palibodha
+ucāvuca	adj	high and low	उच्च-नीच	uccāvaca
+khudaka	adj	lowly	लहान	kṣudraka	khudda
+usaṭa	adj	exalted	उच्च	utsṛṣṭa	usaṭha
+mahālaka	adj	great	मोठा	mahallaka
+mahā	adj	great	महान	mahā
+sādhu	adj	good	चांगले	sādhu	sādhū
+bahu	adj	many	पुष्कळ	bahu	bahū
+bahuvidha	adj	of many kinds	अनेक प्रकारचे	bahuvidha
+vividha	adj	various	विविध	vividha
+vipula	adj	abundant	विपुल	vipula
+ciraṭhitika	adj	long-lasting	चिरस्थायी	cirasthitika	ciraṭhitīka/cilaṭhitika
+dukala	adj	difficult	कठीण	duṣkara	dukaṭa/dukara
+sukala	adj	easy	सोपे	sukara
+pālatika	adj	of the next world	पारलौकिक	pāratrika	pālatrika/pāratrika
+hidatika	adj	of this world	ऐहिक	aihatrika
+savaloka	n	whole world	संपूर्ण जग	sarvaloka
+dhuva	adj	constant	निश्चल	dhruva
+saca	adj	true	खरे	satya
+samaga	adj	united	एकत्र (एकजूट)	samagra	samagga
+majhima	adj	middle	मध्यम	madhyama
+nica	adj	constant	नित्य	nitya	nicca
+sāmaṃta	adj	neighbouring	शेजारचे	sāmanta	samamta
+aṃta	n	border|borders	सीमा	anta
+aṃta	adj	bordering	सीमेवरचे	anta
+avijita	adj	unconquered	अजिंक्य	avijita
+mahāphala	adj	of great fruit	महाफलदायी	mahāphala
+appaphala	adj	of little fruit	अल्पफलदायी	alpaphala	apaphala
+ichhā	nf	wish|wishes	इच्छा	icchā	icchā
+kitti	ni	fame	कीर्ती	kīrti	kiti/kīrti
+yasa	n	glory	यश	yaśas	yaśa
+anuvidhāna	n	conformity	अनुसरण	anuvidhāna
+dasana	n	sight	दर्शन	darśana	darśana
+anugaha	n	favour	अनुग्रह	anugraha
+naya	n	good conduct	नीती	naya
+sīla	n	morality	शील	śīla	śīla
+paṃtha	n	path	मार्ग	panthā
+aṭha	num	eight	आठ	aṣṭa	aṣṭa/aṭṭha
+aṭha	n	purpose|purposes	हेतू	artha	attha/artha/aṭha
+eka	num	one	एक	eka	ekā
+duve	num	two	दोन	dve	duvi/dve/duvā
+tiṃni	num	three	तीन	trīṇi	tini/trīṇi
+catu	num	four	चार	catur	cattāli
+paṃca	num	five	पाच	pañca	paca/pamca
+sa	num	six	सहा	ṣaṭ	cha/ṣa/saḍ
+sata	num	seven	सात	sapta		rare in Ashokan; dropped variants so that satta (being) is not read as seven
+nava	num	nine	नऊ	nava
+dasa	num	ten	दहा	daśa	daśa
+duvādasa	num	twelve	बारा	dvādaśa	dvādasa/duvāḍasa
+tedasa	num	thirteen	तेरा	trayodaśa	telasa
+cāvudasa	num	fourteen	चौदा	caturdaśa	codasa/cāvudasa
+paṃnadasa	num	fifteen	पंधरा	pañcadaśa	paṃcadasa
+vīsati	num	twenty	वीस	viṃśati	visati/vīsa
+saḍuvīsati	num	twenty-six	सव्वीस	ṣaḍviṃśati	saḍuvisati
+satavīsati	num	twenty-seven	सत्तावीस	saptaviṃśati
+sahasa	num	thousand	हजार	sahasra
+satasahasa	num	hundred thousand	लाख	śatasahasra
+diyaḍha	num	one and a half	दीड	dvyardha
+pathama	adj	first	पहिले	prathama	paṭhama/prathama
+dutiya	adj	second	दुसरे	dvitīya	dutīya
+tatiya	adj	third	तिसरे	tṛtīya
+atikaṃta	adj	past	पूर्वीचा (गेलेला)	atikrānta	atikrāta/atikaṃtaṃ
+anāgata	adj	future	भावी	anāgata
+porāṇa	adj	ancient	प्राचीन	paurāṇa	pulāṇa/porāna
+iyaṃ	form	this	ही	iyam	iya/iyaṃ
+ayaṃ	form	this	हा	ayam	aya
+idaṃ	form	this	हे	idam	ida
+imaṃ	form	this	हे	imam	ima
+imāni	form	these	ही	imāni	imani
+imāye	form	by this	यामुळे	anayā	imāya
+imasa	form	of this	याचे	asya	imassa
+imehi	form	by these	यांच्याद्वारे	ebhiḥ
+esa	form	this	हा	eṣa	eso/ese/esā/eṣe/eśa
+etaṃ	form	this	हे	etat	eta/etad
+etāni	form	these	ही	etāni	etani
+etāye	form	for this	यासाठी	etasyai	etāya
+etena	form	by this	यामुळे	etena
+etasa	form	of this	याचे	etasya	etassa
+etasi	form	in this	यामध्ये	etasmin	etamhi
+ete	form	these	हे	ete
+etakā	form	so much	इतके	etāvat	etaka
+se	form	he	तो	saḥ	so/sā
+taṃ	form	that	ते	tat	ta/tad
+tāni	form	those	ती	tāni
+tena	form	by that	त्यामुळे	tena
+tasa	form	of that	त्याचे	tasya	tassa
+tesaṃ	form	of them	त्यांचे	teṣām	tesa/tesāṃ
+tesu	form	among them	त्यांच्यात	teṣu
+te	form	they	ते	te
+ye	form	who	जे	ye	yo/yā
+yaṃ	form	what	जे	yat	ya
+yāni	form	which	जी	yāni
+yena	form	by which	ज्यामुळे	yena
+yasa	form	whose	ज्याचे	yasya
+kiṃ	form	what	काय	kim	ki
+kiṃti	ind	so that	जेणेकरून	kimiti	kiti/kimti
+mama	form	my	माझे	mama	mamā/mamaṃ
+me	form	by me	माझ्याकडून	me
+mamayā	form	by me	माझ्याकडून	mayā	mayā/mamiyā
+hakaṃ	form	I	मी	aham	ahaṃ/haṃ
+tuphe	form	you	तुम्ही	yūyam	tuphe/tuphehi
+tuphākaṃ	form	your	तुमचे	yuṣmākam	tuphāka
+save	form	all	सर्व	sarve	sava/savaṃ/savā/sarve/savāni/sabe/sabbe/sabba/sabbaṃ/sabā	
+savesu	form	in all	सर्वांमध्ये	sarveṣu
+savena	form	by all	सर्वांनी	sarveṇa
+savata	ind	everywhere	सर्वत्र	sarvatra	savatā/sarvatra
+aṃna	adj	other	इतर	anya	aṃña/añña
+aṃnata	ind	elsewhere	इतरत्र	anyatra	aṃñatra
+ca	ind	and	आणि	ca	cā/ce
+pi	ind	also	सुद्धा	api	pī/api
+va	ind	just	च	eva	vā
+eva	ind	just	च	eva	yeva/ceva
+hi	ind	for	कारण	hi	hī
+ti	ind	(end of quotation)	(असे)	iti	iti/tī
+no	ind	not	नाही	no	na/nā/nō
+mā	ind	do not	नको	mā
+kho	ind	indeed	खरोखर	khalu	khu
+hevaṃ	ind	thus	असे	evam	evaṃ/heva
+hemeva	ind	in the same way	तसेच	evam eva	hevameva/evameva
+āha	form	speaks	म्हणतो	āha	aha
+atha	ind	now	आता	atha
+āva	ind	as long as	जोपर्यंत	yāvat	yāva/āvā
+tathā	ind	so	तसे	tathā	tatha
+yathā	ind	as	जसे	yathā	yatha/athā
+hida	ind	here	येथे	iha	idha/iha
+hetā	ind	here	येथे	itaḥ	heta
+ata	ind	here	येथे	atra	atra
+tata	ind	there	तेथे	tatra	tatra
+aja	ind	today	आज	adya	ajā/adya
+puna	ind	again	पुन्हा	punar	punā
+puluva	ind	formerly	पूर्वी	pūrvam	pulava/pūrva
+atana	ind	himself	स्वतः	ātmanā	atanā/ātpa
+sayaṃ	ind	himself	स्वतः	svayam	sāmaṃ
+nāma	ind	indeed	खरोखर	nāma
+pana	ind	but	परंतु	punaḥ
+cu	ind	but	परंतु	tu	tu/chu
+mute	ind	after	नंतर	mukte
+seyathā	ind	as follows	जसे की	tad yathā	seyatha
+api	ind	even	सुद्धा	api
+alaṃ	ind	sufficient	पुरेसे	alam
+bāḍhaṃ	ind	greatly	अतिशय	bāḍham	badhaṃ
+samtaṃ	ind	being	असताना	santam	saṃtaṃ
+anupatipati	ni	conformity	अनुसरण	anupratipatti
+bhuye	ind	more	अधिक	bhūyas	bhuya
+akasmā	ind	without cause	विनाकारण	akasmāt
+ubhaya	adj	both	दोन्ही	ubhaya
+likh	v	write;written	लिहितो;लिहिले;लिहावे;लिहून	likh	lekh
+hu	v	be;been	आहे;झाले;व्हावे;होऊन	bhū	ho/bhav/bhava/hū
+as	v	be;been	आहे;होते;असावे;असून	as	asti/athi
+kal	v	do;done	करतो;केले;करावे;करून	kṛ	kar/kaṭ/kac/kach
+vad	v	say;said	म्हणतो;म्हटले;म्हणावे;म्हणून	vad	vat/vac/vuc
+dekh	v	see;seen	पाहतो;पाहिले;पाहावे;पाहून	dṛś	dakh/pas/dis
+ichh	v	wish;wished	इच्छितो;इच्छिले;इच्छावे;इच्छून	iṣ	ich/ichha
+vaḍh	v	grow;grown	वाढतो;वाढले;वाढावे;वाढून	vṛdh	vadh/vaḍha
+pūj	v	honour;honoured	पूजतो;पूजिले;पूजावे;पूजून	pūj	puj
+mahīy	v	worship;worshipped	पूजतो;पूजा केली;पूजावे;पूजा करून	mahīy	mahiy
+jāy	v	be born;born	जन्मतो;जन्मले;जन्मावे;जन्मून	jan	jā/jāt
+āgac	v	come;come	येतो;आला;यावे;येऊन	āgam	āgāc/āgā
+usāp	v	raise;raised	उभारतो;उभारले;उभारावे;उभारून	ucchrāpay	usapāp/ussāp/usap
+dā	v	give;given	देतो;दिले;द्यावे;देऊन	dā	din/diṃn/dāp
+ālabh	v	kill;killed	मारतो;मारले;मारावे;मारून	ālabh	ālabh/ārabh
+han	v	kill;killed	मारतो;मारले;मारावे;मारून	han	haṃn/haṃñ
+jīv	v	live;lived	जगतो;जगले;जगावे;जगून	jīv
+sun	v	hear;heard	ऐकतो;ऐकले;ऐकावे;ऐकून	śru	suṇ/sot/so
+jān	v	know;known	जाणतो;जाणले;जाणावे;जाणून	jñā	jan/jāṇ
+anusās	v	instruct;instructed	शिकवतो;शिकवले;शिकवावे;शिकवून	anuśās	anusās/anusas
+pavat	v	set going;set going	प्रवर्तित करतो;प्रवर्तित केले;प्रवर्तित करावे;प्रवर्तित करून	pravartay
+paṭivekh	v	look after;looked after	काळजी घेतो;काळजी घेतली;काळजी घ्यावी;काळजी घेऊन	pratyavekṣ	pativekh
+palakam	v	strive;striven	प्रयत्न करतो;प्रयत्न केला;प्रयत्न करावा;प्रयत्न करून	parākram	parakram
+cagh	v	be able;been able	शकतो;शकले;शकावे;शकून	śak	caṃgh
+kham	v	forgive;forgiven	क्षमा करतो;क्षमा केली;क्षमा करावी;क्षमा करून	kṣam	khaṃ
+anuvat	v	follow;followed	अनुसरतो;अनुसरले;अनुसरावे;अनुसरून	anuvṛt	anuvaṭ
+nikham	v	set out;set out	निघतो;निघाले;निघावे;निघून	niṣkram	nikham/nikhām
+ālādh	v	attain;attained	मिळवतो;मिळवले;मिळवावे;मिळवून	ārādh	ārādh/aladh
+vihiṃs	v	harm;harmed	इजा करतो;इजा केली;इजा करावी;इजा करून	vihiṃs	vihis
+bhid	v	break;broken	फोडतो;फोडले;फोडावे;फोडून	bhid	bhet/bhed
+vivās	v	send out;sent out	पाठवतो;पाठवले;पाठवावे;पाठवून	vivāsay	vivas
+āvās	v	make reside;made to reside	वसवतो;वसवले;वसवावे;वसवून	āvāsay	avās
+saṃnaṃdh	v	clothe;clothed	परिधान करवतो;परिधान करवले;परिधान करवावे;परिधान करवून	saṃnah	sanadh/saṃnadh
+visaṃs	v	confide;confided	विश्वास ठेवतो;विश्वास ठेवला;विश्वास ठेवावा;विश्वास ठेवून	viśvas	visvaṃs/vissaṃs
+nikhip	v	deposit;deposited	ठेवतो;ठेवले;ठेवावे;ठेवून	nikṣip	nikhit
+yuj	v	engage;engaged	युक्त करतो;युक्त केले;युक्त करावे;युक्त करून	yuj
+pāpun	v	attain;attained	प्राप्त करतो;प्राप्त केले;प्राप्त करावे;प्राप्त करून	prāpnu	pāpo/pāpuṇ
+upag	v	join;joined	सामील होतो;सामील झाले;सामील व्हावे;सामील होऊन	upagam	upayā/upay
+lop	v	destroy;destroyed	नष्ट करतो;नष्ट केले;नष्ट करावे;नष्ट करून	lopay
+khan	v	dig;dug	खणतो;खणले;खणावे;खणून	khan	khān
+lop	v	plant;planted	लावतो;लावले;लावावे;लावून	ropay	rop/lopāp
+ānap	v	order;ordered	आज्ञा देतो;आज्ञा दिली;आज्ञा द्यावी;आज्ञा देऊन	ājñāpay	ānapay/ānāp
+mokh	v	release;released	सोडतो;सोडले;सोडावे;सोडून	mocay	mokhap/moc
+vijin	v	conquer;conquered	जिंकतो;जिंकले;जिंकावे;जिंकून	vijay	vij/vijay
+anusoc	v	regret;regretted	पश्चात्ताप करतो;पश्चात्ताप केला;पश्चात्ताप करावा;पश्चात्ताप करून	anuśoc	anusoc
+mann	v	consider;considered	मानतो;मानले;मानावे;मानून	man	mann/maṃn
+abhilam	v	delight;delighted	आनंद घेतो;आनंद घेतला;आनंद घ्यावा;आनंद घेऊन	abhiram	abhiram
+gacch	v	go;gone	जातो;गेले;जावे;जाऊन	gam	gacha/gaṃch/gam
+nisij	v	sit;seated	बसतो;बसले;बसावे;बसून	niṣad	nisīd
+khād	v	eat;eaten	खातो;खाल्ले;खावे;खाऊन	khād
+viket	v	sell;sold	विकतो;विकले;विकावे;विकून	vikrī	vik
+jhāp	v	burn;burnt	जाळतो;जाळले;जाळावे;जाळून	kṣāpay	jhāpay
+anusay	v	go on tour;gone on tour	दौरा करतो;दौरा केला;दौरा करावा;दौरा करून	anusaṃyā	anusaṃyā
+sukhay	v	make happy;made happy	सुखी करतो;सुखी केले;सुखी करावे;सुखी करून	sukhay
+pāpov	v	obtain;obtained	मिळवतो;मिळवले;मिळवावे;मिळवून	prāpnu
+abhisic	v	anoint;anointed	अभिषेक करतो;अभिषेक केला;अभिषेक करावा;अभिषेक करून	abhiṣic	abhisi
+vā	ind	or	किंवा	vā		
+kena	form	by anyone	कोणीही	kena	kenaci	with pi: "by anyone"
+kecha	form	some	काही	kecit	keci/kechi	
+kiṃci	form	anything	काहीही	kiṃcit	kichi/kiṃchi	
+koci	form	anyone	कोणीही	kaścit	kochi	
+bhakh	v	break up;broken up	फोडतो;फोडले;फोडावे;फोडून	bhañj	bhākh/bhaṃj	
+dhaṃmavaḍhi	ni	growth of dhamma	धम्माची वाढ	dharmavṛddhi		
+vaḍhi	ni	growth	वाढ	vṛddhi	vadhi/vuḍhi	
+hevaṃ	ind	thus	असे	evam	hevaṃ	
+aṃtika	n	presence	समीप	antika	atika	"upāsakānaṃ aṃtikaṃ": to the lay worshippers
+viyaṃjana	n	letter (wording)|letters	मजकूर	vyañjana	vyaṃjana/viyajana	
+satta	n	being|beings	प्राणी	sattva		PTS p.673 satta (2) "a living being, creature"
+sukhita	adj	happy	सुखी	sukhita	sukhitā/sukhite/sukhitaṃ	PTS p.716 sukhita "happy, blest, glad"
+sabba	adj	all	सर्व	sarva	sava/sabe/sabbe	PTS p.681 sabba (adj.) "all"
+om	ind	Om	ॐ	om	oṃ	sacred syllable; kept as a name-like word
